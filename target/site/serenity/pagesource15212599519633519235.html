@@ -1,0 +1,1113 @@
+<html lang='en'><head><link href='prism/prism.css' rel='stylesheet' /></head><body><script src='prism/prism.js'></script><body><div><pre><code class='language-html'>&lt;html ng-app="comerApp" ng-controller="initController" lang="es-MX" class="objectfit object-fit ng-scope"&gt;<br/>
+ &lt;head&gt;<br/>
+  &lt;style type="text/css"&gt;[uib-typeahead-popup].dropdown-menu{display:block;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.uib-time input{width:50px;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;[uib-tooltip-popup].tooltip.top-left &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.top-right &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.bottom-left &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.bottom-right &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.left-top &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.left-bottom &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.right-top &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.right-bottom &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.top-left &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.top-right &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.bottom-left &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.bottom-right &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.left-top &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.left-bottom &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.right-top &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.right-bottom &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.top-left &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.top-right &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.bottom-left &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.bottom-right &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.left-top &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.left-bottom &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.right-top &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.right-bottom &gt; .tooltip-arrow,[uib-popover-popup].popover.top-left &gt; .arrow,[uib-popover-popup].popover.top-right &gt; .arrow,[uib-popover-popup].popover.bottom-left &gt; .arrow,[uib-popover-popup].popover.bottom-right &gt; .arrow,[uib-popover-popup].popover.left-top &gt; .arrow,[uib-popover-popup].popover.left-bottom &gt; .arrow,[uib-popover-popup].popover.right-top &gt; .arrow,[uib-popover-popup].popover.right-bottom &gt; .arrow,[uib-popover-html-popup].popover.top-left &gt; .arrow,[uib-popover-html-popup].popover.top-right &gt; .arrow,[uib-popover-html-popup].popover.bottom-left &gt; .arrow,[uib-popover-html-popup].popover.bottom-right &gt; .arrow,[uib-popover-html-popup].popover.left-top &gt; .arrow,[uib-popover-html-popup].popover.left-bottom &gt; .arrow,[uib-popover-html-popup].popover.right-top &gt; .arrow,[uib-popover-html-popup].popover.right-bottom &gt; .arrow,[uib-popover-template-popup].popover.top-left &gt; .arrow,[uib-popover-template-popup].popover.top-right &gt; .arrow,[uib-popover-template-popup].popover.bottom-left &gt; .arrow,[uib-popover-template-popup].popover.bottom-right &gt; .arrow,[uib-popover-template-popup].popover.left-top &gt; .arrow,[uib-popover-template-popup].popover.left-bottom &gt; .arrow,[uib-popover-template-popup].popover.right-top &gt; .arrow,[uib-popover-template-popup].popover.right-bottom &gt; .arrow{top:auto;bottom:auto;left:auto;right:auto;margin:0;}[uib-popover-popup].popover,[uib-popover-html-popup].popover,[uib-popover-template-popup].popover{display:block !important;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.uib-datepicker-popup.dropdown-menu{display:block;float:none;margin:0;}.uib-button-bar{padding:10px 9px 2px;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.uib-position-measure{display:block !important;visibility:hidden !important;position:absolute !important;top:-9999px !important;left:-9999px !important;}.uib-position-scrollbar-measure{position:absolute !important;top:-9999px !important;width:50px !important;height:50px !important;overflow:scroll !important;}.uib-position-body-scrollbar-measure{overflow:scroll !important;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.uib-datepicker .uib-title{width:100%;}.uib-day button,.uib-month button,.uib-year button{min-width:100%;}.uib-left,.uib-right{width:100%}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.ng-animate.item:not(.left):not(.right){-webkit-transition:0s ease-in-out left;transition:0s ease-in-out left}&lt;/style&gt;<br/>
+  &lt;style&gt;@charset "UTF-8";[ng\:cloak],[ng-cloak],[data-ng-cloak],[x-ng-cloak],.ng-cloak,.x-ng-cloak,.ng-hide:not(.ng-hide-animate){display:none !important;}ng\:form{display:block;}.ng-animate-shim{visibility:hidden;}.ng-anchor{position:absolute;}&lt;/style&gt;<br/>
+  &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8"&gt;<br/>
+  &lt;meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"&gt;<br/>
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0"&gt;<br/>
+  &lt;meta name="title" content="La Comer | Inicio"&gt;<br/>
+  &lt;meta name="keywords" content="La Comer, Comercial Mexicana, ComercialMexicana, Tienda, Departamentos, Abarrotes, Alimentos, Variedad,  Calidad, Promociones, Productos, Frutas y verduras, Carnes, Electrónica, Electrodomésticos, Precio, Supermercado, Super, Ofertas, Compra en línea, Haz tu pedido, Entrega a domicilio, Servicio a domicilio, Ecommerce, La Comer en tu casa, Tarjeta de puntos, Consumibles, Martes de Carne, Miércoles de Plaza, Dónde comprar, Pago de servicios, Tarjeta, Puntos PayBack"&gt;<br/>
+  &lt;meta name="description" content="Entra a La Comer y encuentra la mejor variedad de productos y alimentos para toda tu familia; compra en línea y recibe en la puerta de tu casa. ¡Ingresa!"&gt;<br/>
+  &lt;meta name="facebook-domain-verification" content="nls888j0fda3ka2lu7jndnvspay0hv"&gt;<br/>
+  &lt;title update-title=""&gt;La Comer | Productos&lt;/title&gt;<br/>
+  &lt;script async src="https://scripts.clarity.ms/0.8.30/clarity.js"&gt;&lt;/script&gt;<br/>
+  &lt;script async src="https://www.clarity.ms/tag/uet/97132551"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://www.googletagmanager.com/gtag/destination?id=AW-868712951&amp;cx=c&amp;gtm=4e59u1"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://analytics.tiktok.com/i18n/pixel/static/identify_4e6f0095.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://analytics.tiktok.com/i18n/pixel/static/main.MTE0NjY3MDc0MQ.js" data-id="CHRLGKJC77U4209V0NBG"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://www.google-analytics.com/plugins/ua/linkid.js"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://connect.facebook.net/signals/config/1220536175029968?v=2.9.233&amp;r=stable&amp;domain=www.lacomer.com.mx&amp;hme=dcbbef44c997927c5af260dbc0059090127dce285cd316734e66d01ffe06084e&amp;ex_m=88%2C150%2C130%2C19%2C123%2C62%2C42%2C124%2C69%2C61%2C137%2C77%2C13%2C87%2C27%2C118%2C109%2C67%2C70%2C117%2C134%2C96%2C139%2C7%2C3%2C4%2C6%2C5%2C2%2C78%2C86%2C140%2C214%2C162%2C56%2C219%2C216%2C217%2C49%2C177%2C26%2C66%2C223%2C222%2C165%2C29%2C55%2C8%2C58%2C82%2C83%2C84%2C89%2C113%2C28%2C25%2C116%2C112%2C111%2C131%2C68%2C133%2C132%2C44%2C114%2C54%2C106%2C12%2C136%2C39%2C205%2C207%2C172%2C22%2C23%2C24%2C16%2C17%2C38%2C34%2C36%2C35%2C73%2C79%2C81%2C94%2C122%2C125%2C40%2C95%2C20%2C18%2C100%2C63%2C32%2C127%2C126%2C128%2C119%2C21%2C31%2C53%2C93%2C135%2C64%2C15%2C30%2C187%2C158%2C265%2C203%2C148%2C190%2C183%2C91%2C115%2C72%2C104%2C48%2C41%2C102%2C103%2C108%2C52%2C14%2C110%2C101%2C59%2C43%2C97%2C47%2C50%2C46%2C85%2C138%2C0%2C107%2C11%2C105%2C9%2C1%2C51%2C80%2C57%2C129%2C60%2C99%2C76%2C75%2C45%2C120%2C74%2C71%2C65%2C98%2C90%2C37%2C121%2C33%2C92%2C10%2C141" async&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://connect.facebook.net/en_US/fbevents.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CHRLGKJC77U4209V0NBG&amp;lib=ttq"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://bat.bing.com/bat.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://www.google-analytics.com/analytics.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://www.googletagmanager.com/gtag/js?id=G-RG59JY5GCG&amp;cx=c&amp;gtm=4e59u1"&gt;&lt;/script&gt;<br/>
+  &lt;script id="emarsys_webpersonalization_es6" src="//static.scarabresearch.com/wpjs/wpes6.js?ts=2909" charset="utf-8"&gt;&lt;/script&gt;<br/>
+  &lt;script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P3CTRQPF"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P3CTRQPF');&lt;/script&gt;<br/>
+  &lt;script async src="https://www.googletagmanager.com/gtm.js?id=GTM-572PZSB"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-572PZSB');&lt;/script&gt;<br/>
+  &lt;script id="emarsys_webpersonalization_loader" src="//static.scarabresearch.com/wpjs/wploader.js?ts=2909" charset="utf-8"&gt;&lt;/script&gt;<br/>
+  &lt;script id="medallia" src="//resources.digital-cloud-west.medallia.com/wdcwest/304328/onsite/embed.js"&gt;&lt;/script&gt;<br/>
+  &lt;script id="scarab-js-api" src="//cdn.scarabresearch.com/js/1957610D81E0E8C9/scarab-v2.js"&gt;&lt;/script&gt;<br/>
+  &lt;script async src="https://chimpstatic.com/mcjs-connected/js/users/f651e7d8ade034290157c6a36/509ac4f3a004e90fd17e44a40.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="/ruxitagentjs_ICA7NVfghqrux_10321250808084810.js" data-dtconfig="rid=RID_-78704260|rpid=-1478934084|domain=lacomer.com.mx|reportUrl=/rb_bf71337grv|app=633c65e645b36db7|cuc=9pkexgz0|owasp=1|mel=100000|featureHash=ICA7NVfghqrux|md=mdcc1=a#helolbl,mdcc2=a#idTituloSuc|lastModification=1757532797634|tp=500,50,0|srvr=order-list%3FsuccId%3D363%26succFmt%3D200|rdnt=1|uxrgce=1|srbbv=2|agentUri=/ruxitagentjs_ICA7NVfghqrux_10321250808084810.js"&gt;&lt;/script&gt;<br/>
+  &lt;script&gt;<br/>
+		(function(window) {<br/>
+			if (window.location.href.indexOf("detarticuloFolleto") &lt;= 0) {<br/>
+				if (window.self !== window.top) {<br/>
+					if (window.location !== window.top.location) {<br/>
+						console.log("window.location: " + window.location);<br/>
+						console.log("window.top.location: " + window.top.location);<br/>
+						window.top.location = window.location;<br/>
+					}<br/>
+					window.top.location.reload();<br/>
+				}<br/>
+			}<br/>
+		})(this);<br/>
+	&lt;/script&gt;<br/>
+  &lt;script src="https://cdn.jsdelivr.net/npm/jquery@1.12.4/dist/jquery.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.2/angular.min.js" integrity="sha384-c+qsMuWimzoMxDpSd67QtX89Nctaxh/CBMTgEnKrTahfMz1HgjjwqrzEGYXMZxYi" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-animate/1.8.2/angular-animate.min.js" integrity="sha384-l+L0nljMeJQ9XO6ThowmWPwXN3HPipPtsoKOiAECuIJwMOUSY0iAbK7aJsshDIO4" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-route/1.8.2/angular-route.min.js" integrity="sha384-j2oiiLizQ/ChY//Tz5sYeVgmUHH83EXt+d4OthErhOebF3bWOfruofY7aNuGCFWj" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script id="mcjs"&gt;!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,'script','https://chimpstatic.com/mcjs-connected/js/users/f651e7d8ade034290157c6a36/509ac4f3a004e90fd17e44a40.js');&lt;/script&gt;<br/>
+  &lt;style&gt;[data-wps-guard] {<br/>
+  top: 0;<br/>
+  right: 0;<br/>
+  bottom: 0;<br/>
+  left: 0;<br/>
+  overflow: hidden; }<br/>
+<br/>
+[data-wps-guard="hidden"] {<br/>
+  display: none; }<br/>
+<br/>
+[data-wps-href], [data-wps-popup-close-intent] {<br/>
+  cursor: pointer; }<br/>
+@charset "UTF-8";<br/>
+[data-wps-popup] {<br/>
+  display: flex;<br/>
+  position: fixed;<br/>
+  left: 0;<br/>
+  top: 0;<br/>
+  bottom: 0;<br/>
+  right: 0;<br/>
+  justify-content: center;<br/>
+  align-items: center;<br/>
+  background: rgba(128, 128, 128, 0.5);<br/>
+  flex-direction: column;<br/>
+  box-sizing: content-box;<br/>
+  z-index: 2147483647 !important; }<br/>
+<br/>
+[data-wps-popup].hide-popup,<br/>
+[data-wps-popup="hidden"] {<br/>
+  display: none; }<br/>
+<br/>
+[data-wps-popup-content] {<br/>
+  max-width: 80%;<br/>
+  max-height: 90%;<br/>
+  background: transparent;<br/>
+  display: flex;<br/>
+  flex-direction: column;<br/>
+  box-sizing: content-box; }<br/>
+<br/>
+[data-wps-popup-content-body] {<br/>
+  background: transparent;<br/>
+  /* padding: 1em; */<br/>
+  border: none;<br/>
+  max-height: 100%;<br/>
+  overflow: auto;<br/>
+  box-sizing: content-box; }<br/>
+  [data-wps-popup-content-body].bordered {<br/>
+    background: white;<br/>
+    border: 1em solid white; }<br/>
+<br/>
+[data-wps-popup-close] {<br/>
+  background: white;<br/>
+  align-self: flex-end;<br/>
+  position: relative;<br/>
+  left: 0;<br/>
+  cursor: pointer;<br/>
+  font-size: 25px;<br/>
+  box-sizing: content-box; }<br/>
+<br/>
+[data-wps-popup-close]:before {<br/>
+  width: 1em;<br/>
+  height: 1em;<br/>
+  content: '×';<br/>
+  text-align: center;<br/>
+  line-height: 1em;<br/>
+  padding: 0.2em;<br/>
+  display: block;<br/>
+  box-sizing: content-box;<br/>
+  color: #000000; }<br/>
+<br/>
+.wps-e-form {<br/>
+  max-width: 650px; }<br/>
+<br/>
+.wps-e-form img[src*='trans.gif'] {<br/>
+  height: 5px; }<br/>
+<br/>
+.wps-e-form table &gt; thead &gt; tr &gt; th,<br/>
+.wps-e-form table &gt; tbody &gt; tr &gt; th,<br/>
+.wps-e-form table &gt; tfoot &gt; tr &gt; th,<br/>
+.wps-e-form table &gt; thead &gt; tr &gt; td,<br/>
+.wps-e-form table &gt; tbody &gt; tr &gt; td,<br/>
+.wps-e-form table &gt; tfoot &gt; tr &gt; td {<br/>
+  padding: 0; }<br/>
+<br/>
+.wps-ribbon-hidden {<br/>
+  position: absolute;<br/>
+  left: 10000px; }<br/>
+@charset "UTF-8";<br/>
+[data-wps-ribbon] {<br/>
+  display: block;<br/>
+  width: 100%;<br/>
+  min-height: 35px;<br/>
+  height: auto;<br/>
+  box-sizing: content-box;<br/>
+  z-index: 2147483640 !important;<br/>
+  background-color: white; }<br/>
+<br/>
+[data-wps-ribbon="hidden"] {<br/>
+  display: none; }<br/>
+<br/>
+[data-wps-ribbon-placement="TOP"] {<br/>
+  top: 0; }<br/>
+<br/>
+[data-wps-ribbon-placement="BOTTOM"] {<br/>
+  bottom: 0; }<br/>
+<br/>
+[data-wps-ribbon-floating="true"] {<br/>
+  position: relative;<br/>
+  z-index: 0; }<br/>
+<br/>
+[data-wps-ribbon-floating="false"] {<br/>
+  position: fixed;<br/>
+  left: 0;<br/>
+  right: 0; }<br/>
+<br/>
+[data-wps-ribbon-content-body] {<br/>
+  width: 100%;<br/>
+  height: auto;<br/>
+  display: block;<br/>
+  position: relative; }<br/>
+  [data-wps-ribbon-content-body] iframe {<br/>
+    width: 100%; }<br/>
+<br/>
+[data-wps-ribbon-close] {<br/>
+  cursor: pointer;<br/>
+  font-size: 25px;<br/>
+  box-sizing: content-box;<br/>
+  position: absolute;<br/>
+  right: 7px;<br/>
+  top: 0;<br/>
+  color: white; }<br/>
+<br/>
+[data-wps-ribbon-close]:before {<br/>
+  width: 1em;<br/>
+  height: 1em;<br/>
+  content: '×';<br/>
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);<br/>
+  text-align: center;<br/>
+  line-height: 1em;<br/>
+  padding: 0.2em;<br/>
+  display: block;<br/>
+  box-sizing: content-box;<br/>
+  font-family: Arial, sans-serif;<br/>
+  font-size: 28px; }<br/>
+&lt;/style&gt;<br/>
+  &lt;script src="https://unpkg.com/@topsort/analytics.js@2.4.0/dist/ts.js"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://bat.bing.com/p/action/97132551.js" type="text/javascript" async data-ueto="ueto_57bcd9ed2d"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://www.artfut.com/static/tracking.min.js?campaign_code=a3f98c12b7" defer onerror="ADMITAD.onError.call(this, &quot;3&quot;)"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://www.artfut.com/static/crossdevice.min.js?campaign_code=a3f98c12b7" defer onerror="ADMITAD.onError.call(this, &quot;4&quot;)"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/868712951/?random=1759420902200&amp;cv=11&amp;fst=1759420902200&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be59u1v889987552z876670680za200zb76670680zd76670680xea&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527906~104528501~104684208~104684211~104948813~115480710~115834633~115834635&amp;u_w=1536&amp;u_h=960&amp;url=https%3A%2F%2Fwww.lacomer.com.mx%2Flacomer%2F&amp;label=ykAgCI6voK0BEPeDnp4D&amp;frm=0&amp;tiba=La%20Comer%20%7C%20Tienda%20en%20L%C3%ADnea&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1650785875.1759420901&amp;uaa=x86&amp;uab=64&amp;uafvl=Not%253BA%253DBrand%3B99.0.0.0%7CGoogle%2520Chrome%3B139.0.7258.128%7CChromium%3B139.0.7258.128&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=19.0.0&amp;uaw=0&amp;_tu=CA&amp;rfmt=3&amp;fmt=4"&gt;&lt;/script&gt;<br/>
+  &lt;style type="text/css" id="kampyleStyle"&gt;.noOutline{outline: none !important;}.wcagOutline:focus{outline: 1px dashed #595959 !important;outline-offset: 2px !important;transition: none !important;}&lt;/style&gt;<br/>
+  &lt;script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/61/14/intl/es_ALL/common.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/61/14/intl/es_ALL/util.js"&gt;&lt;/script&gt;<br/>
+ &lt;/head&gt;<br/>
+ &lt;body ng-show="isPageFullLoaded" update-suc="" class="  pace-running" style=""&gt;<br/>
+  &lt;div class="pace pace-active"&gt;<br/>
+   &lt;div class="pace-progress" data-progress-text="30%" data-progress="30" style="width: 30.2118%;"&gt;<br/>
+    &lt;div class="pace-progress-inner"&gt;&lt;/div&gt;<br/>
+   &lt;/div&gt;<br/>
+   &lt;div class="pace-activity"&gt;&lt;/div&gt;<br/>
+  &lt;/div&gt;&lt;!-- ngIf: configReady --&gt;&lt;ng-template ng-if="configReady" class="ng-scope" style=""&gt;<br/>
+   &lt;link rel="icon" type="image/png" href="https://www.lacomer.com.mx/favicon.ico"&gt;<br/>
+   &lt;link href="https://fonts.googleapis.com/css?family=Poiret+One|Julius+Sans+One|Ubuntu:300,400,700" rel="stylesheet"&gt;<br/>
+   &lt;link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&amp;display=swap" rel="stylesheet"&gt;<br/>
+   &lt;link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha256-eZrrJcwDc/3uDhsdt61sL2oOBY362qM3lon1gyExkL0=" crossorigin="anonymous" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha256-7s5uDGW3AHqw6xtJmNNtr+OBRJUlgkNJEo78P4b0yRw=" crossorigin="anonymous" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="https://cdn.jsdelivr.net/npm/eonasdan-bootstrap-datetimepicker@4.17.47/build/css/bootstrap-datetimepicker.min.css" rel="stylesheet" integrity="sha256-yMjaV542P+q1RnH6XByCPDfUFhmOafWbeLPmqKh11zo=" crossorigin="anonymous" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css" rel="stylesheet" integrity="sha256-jySGIHdxeqZZvJ9SHgPNjbsBP8roij7/WjgkoGTJICk=" crossorigin="anonymous" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css" rel="stylesheet" integrity="sha256-WmhCJ8Hu9ZnPRdh14PkGpz4PskespJwN5wwaFOfvgY8=" crossorigin="anonymous" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="https://cdn.jsdelivr.net/npm/animate.css@3.5.1/animate.min.css" rel="stylesheet" integrity="sha256-1hIhSlowg4vqaFZ/bikPMfEGwSgM0FtIs7mx1PADHCk=" crossorigin="anonymous" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="https://cdnjs.cloudflare.com/ajax/libs/jquery.smartmenus/1.1.0/addons/bootstrap/jquery.smartmenus.bootstrap.min.css" rel="stylesheet" integrity="sha256-cR8T7NOPJX/J4mreKR9F+Tivevlmy+aGrI5/S/zvmwU=" crossorigin="anonymous" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.32/owl.carousel.min.css" rel="stylesheet" integrity="sha256-32bvJeMBMKpE4/H76dGNHxOyIleIyj8UXNp3SwAGO14=" crossorigin="anonymous" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.32/owl.theme.min.css" rel="stylesheet" integrity="sha256-2DoaRRHfHWna6mpfGImxAx/cu0vFGpqEkcf/YXf+yk4=" crossorigin="anonymous" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="/lacomer/css/pnotify.custom.min.css" rel="stylesheet" type="text/css" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="/lacomer/css/wizard.css" rel="stylesheet" type="text/css" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link href="/lacomer/css/nano.css" rel="stylesheet" type="text/css" media="all" onload="this.media='all'"&gt;<br/>
+   &lt;link ng-href="/lacomer/css/lacomer/style.min.css?000000527" rel="stylesheet" type="text/css" media="all" onload="this.media='all'" href="/lacomer/css/lacomer/style.min.css?000000527"&gt;<br/>
+  &lt;/ng-template&gt;&lt;!-- end ngIf: configReady --&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+<br/>
+			// Removed IE support in this demo for the sake of simplicity<br/>
+<br/>
+			(function() {<br/>
+<br/>
+				if (!sessionStorage.length) {<br/>
+					// Ask other tabs for session storage<br/>
+					localStorage.setItem('getSessionStorage', Date.now());<br/>
+				}<br/>
+<br/>
+				window.addEventListener('storage', function(event) {<br/>
+<br/>
+					//console.log('storage event', event);<br/>
+<br/>
+					if (event.key == 'getSessionStorage') {<br/>
+						// Some tab asked for the sessionStorage -&gt; send it<br/>
+<br/>
+						localStorage.setItem('sessionStorage', JSON.stringify(sessionStorage));<br/>
+						localStorage.removeItem('sessionStorage');<br/>
+<br/>
+					} else if (event.key == 'sessionStorage' && !sessionStorage.length) {<br/>
+						// sessionStorage is empty -&gt; fill it<br/>
+<br/>
+						var data = JSON.parse(event.newValue);<br/>
+<br/>
+						for (key in data) {<br/>
+							sessionStorage.setItem(key, data[key]);<br/>
+						}<br/>
+					}<br/>
+				});<br/>
+<br/>
+				window.onbeforeunload = function() {<br/>
+					//sessionStorage.clear();<br/>
+				};<br/>
+<br/>
+			})();<br/>
+		&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+			var ScarabQueue = ScarabQueue || [];<br/>
+			(function(id) {<br/>
+				if (document.getElementById(id)) return;<br/>
+				var js = document.createElement('script'); js.id = id;<br/>
+				js.src = '//cdn.scarabresearch.com/js/1957610D81E0E8C9/scarab-v2.js';<br/>
+				var fs = document.getElementsByTagName('script')[0];<br/>
+				fs.parentNode.insertBefore(js, fs);<br/>
+			})('scarab-js-api');<br/>
+		&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+		(function(id) {<br/>
+			if (document.getElementById(id)) return;<br/>
+			var js = document.createElement('script'); js.id = id;<br/>
+			js.src = '//resources.digital-cloud-west.medallia.com/wdcwest/304328/onsite/embed.js';<br/>
+			var fs = document.getElementsByTagName('script')[0];<br/>
+			fs.parentNode.insertBefore(js, fs);<br/>
+		})('medallia');<br/>
+	&lt;/script&gt;&lt;!-- inject:EVO  --&gt;<br/>
+  &lt;script&gt;<br/>
+		document.write ('&lt;script src="https://cashierui-api.evomexico.mx/js/api.js?ts=' + Date.now () + '"\&gt;&lt;\/script&gt;');<br/>
+	&lt;/script&gt;<br/>
+  &lt;script src="https://cashierui-api.evomexico.mx/js/api.js?ts=1759420899970"&gt;&lt;/script&gt;<br/>
+  &lt;style&gt;<br/>
+		#ipgCashierDiv{<br/>
+			max-width: 600px;<br/>
+			min-width: 340px;<br/>
+			height: 400px;<br/>
+			border: 1px solid gray;<br/>
+			margin: 10px;<br/>
+		}<br/>
+	&lt;/style&gt;&lt;!-- endinject:EVO --&gt; &lt;!-- inject: AMEX Api --&gt;<br/>
+  &lt;script src="https://gateway-na.americanexpress.com/static/checkout/checkout.min.js" data-error="errorCallback" data-cancel="cancelCallback"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+			function errorCallback(error) {<br/>
+				  console.log(JSON.stringify(error));<br/>
+			}<br/>
+			function cancelCallback() {<br/>
+				  console.log('Payment cancelled');<br/>
+			}<br/>
+		&lt;/script&gt;&lt;!-- endinject: AMEX Api --&gt; &lt;!-- inject: Open Pay Api --&gt;<br/>
+  &lt;script type="text/javascript" src="https://openpay.s3.amazonaws.com/openpay.v1.min.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="https://openpay.s3.amazonaws.com/openpay-data.v1.min.js"&gt;&lt;/script&gt;&lt;!-- endinject: Open Pay Api --&gt; &lt;!-- inject: Token TopSort--&gt;<br/>
+  &lt;script&gt;<br/>
+                window.TS = {<br/>
+                    token: "TSE_5Ni8bSbUZO9szqYPpw5zCFLiX2xeo41OkJiy"                			};<br/>
+            &lt;/script&gt;&lt;!-- endinject: Token TopSort--&gt; &lt;!-- Google Tag Manager (noscript) --&gt;<br/>
+  &lt;noscript&gt;<br/>
+   &lt;iframe src="https://www.googletagmanager.com/ns.html?id=GTM-572PZSB" height="0" width="0" style="display:none;visibility:hidden"&gt;&lt;/iframe&gt;<br/>
+  &lt;/noscript&gt;<br/>
+  &lt;noscript&gt;<br/>
+   &lt;iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P3CTRQPF" height="0" width="0" style="display:none;visibility:hidden"&gt;&lt;/iframe&gt;<br/>
+  &lt;/noscript&gt;&lt;!-- End Google Tag Manager (noscript) --&gt;<br/>
+  &lt;section id="sectionPrin"&gt;&lt;!-- Fixed navbar start --&gt; &lt;!-- header start --&gt; &lt;!-- ngIf: configReady --&gt;&lt;!-- uiView: headerState --&gt;<br/>
+   &lt;div ui-view="headerState" ng-if="configReady" class="ng-scope" style=""&gt;<br/>
+    &lt;!-- &lt;section id="header-secction" ng-if="showHeader"&gt; --&gt;<br/>
+    &lt;section id="header-secction" ng-show="showHeader" class="ng-scope"&gt;&lt;input type="hidden" id="cambioSuccu" value="false" autocomplete="off"&gt; &lt;input type="hidden" value="0" id="nuevoTotal" autocomplete="off"&gt; &lt;input type="hidden" id="hidCartContinue" value="" autocomplete="off"&gt;<br/>
+     &lt;div id="contenedor_carrito" class="nav navbar-nav navbar-right "&gt;&lt;shopping-cart-header data="{&quot;idPedido&quot;:&quot;0&quot;,&quot;idPedidoTmp&quot;:&quot;0&quot;,&quot;totalCarrito&quot;:0,&quot;totalCarritoPesos&quot;:&quot;0&quot;,&quot;hiddenTotArt&quot;:&quot;hidden&quot;,&quot;mostrarModalCambioSu&quot;:&quot;SI&quot;,&quot;listaCarrito&quot;:[],&quot;isEdicion&quot;:false}" class="ng-isolate-scope"&gt;<br/>
+       &lt;div id="loadingImg2" style="display: none; height: 0" ng-init="init();"&gt;&lt;/div&gt;<br/>
+       &lt;div class="addCartMessage" style="display: none; visibility: hidden;"&gt;&lt;/div&gt;<br/>
+       &lt;div class="addCartStatus" style="display: none; visibility: hidden;"&gt;&lt;/div&gt;<br/>
+       &lt;input type="hidden" id="TotalCarritoHidden" value="0" autocomplete="off"&gt;<br/>
+       &lt;input type="hidden" id="TotalArtCarritoHidden" value="0" autocomplete="off"&gt;<br/>
+       &lt;input type="hidden" id="TemporalpediId" value="0" autocomplete="off"&gt; &lt;!-- ngIf: (user.ClieId != null && user.ClieId != 0) && ( carrito.listaCarrito == null || carrito.totalCarrito == 0)  --&gt; &lt;!-- ngIf: (user.ClieId == null || user.ClieId == 0) && ( carrito.listaCarrito == null || carrito.totalCarrito == 0)  --&gt;<br/>
+       &lt;ng-template ng-if="(user.ClieId == null || user.ClieId == 0) &amp;&amp; ( carrito.listaCarrito == null || carrito.totalCarrito == 0) " class="ng-scope"&gt;<br/>
+        &lt;input type="hidden" id="mostrarModalCambioSuc" value="SI" autocomplete="off"&gt;<br/>
+       &lt;/ng-template&gt;&lt;!-- end ngIf: (user.ClieId == null || user.ClieId == 0) && ( carrito.listaCarrito == null || carrito.totalCarrito == 0)  --&gt;<br/>
+      &lt;/shopping-cart-header&gt;<br/>
+     &lt;/div&gt;<br/>
+     &lt;form class="ng-pristine ng-valid"&gt;<br/>
+      &lt;div id="wrapper" class="clearfix"&gt;<br/>
+       &lt;div id="header"&gt;<br/>
+        &lt;div class="header-top header-mobile"&gt;&lt;!-- Menu first part --&gt;<br/>
+         &lt;div class="container"&gt;<br/>
+          &lt;div class="row"&gt;&lt;!-- ngIf: windowWidth &lt; 768 --&gt; &lt;!--hmenu--&gt;<br/>
+           &lt;div class="col-sm-1 col-md-1 col-lg-1 hmenu hidden-xs hidden-md-up text-center" ng-show="showHeader"&gt;&lt;a href="" id="js-menu-trigger" class="menu-trigger" style="cursor:pointer;"&gt; &lt;i class="fa fa-bars" aria-hidden="true"&gt;&lt;/i&gt; &lt;/a&gt;<br/>
+           &lt;/div&gt;<br/>
+           &lt;div id="logo" class="col-xs-8 col-sm-3 hidden-sm-down"&gt;&lt;a class="img-responsive" ui-sref="home" href="#!/home"&gt; &lt;img class="img-responsive" ng-src="/lacomer/assets/images/lacomer/logo.png" alt="LaComer" src="/lacomer/assets/images/lacomer/logo.png"&gt; &lt;/a&gt; &lt;input type="hidden" id="pathImage" value="assets/images/lacomer/" autocomplete="off"&gt;<br/>
+           &lt;/div&gt;<br/>
+           &lt;div class="col-xs-2 pt-10 hidden-sm hidden-md hidden-lg" ng-show="showHeader"&gt;<br/>
+            &lt;div class="header-top-right"&gt;<br/>
+             &lt;div class="carshop-icon carrito"&gt;&lt;input type="hidden" id="pediId" value="0" autocomplete="off"&gt; &lt;a style="cursor: pointer" ng-click="loadCarrito();"&gt; &lt;img ng-src="/lacomer/assets/images/lacomer/carrito.png" alt="Mi carrito" src="/lacomer/assets/images/lacomer/carrito.png"&gt;<br/>
+               &lt;div class="carshop-number  hidden" id="carshop-number" style=""&gt;&lt;input type="hidden" id="carTotal" value="0" autocomplete="off"&gt; &lt;label class="carritoTotal ng-binding"&gt;0 &lt;/label&gt;<br/>
+               &lt;/div&gt;&lt;/a&gt;<br/>
+             &lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+           &lt;/div&gt;&lt;!-- Barra y boton de busqueda funcional --&gt;<br/>
+           &lt;div class="col-xs-12 col-sm-5 col-md-6 col-lg-6" id="search-cont"&gt;<br/>
+            &lt;div class="middle-cont"&gt;<br/>
+             &lt;div class="middle-in"&gt;&lt;search-bar ng-show="showHeader" class="ng-isolate-scope"&gt;<br/>
+               &lt;div id="search"&gt;<br/>
+                &lt;div class="form-group row" ng-init="init();"&gt;<br/>
+                 &lt;div class="col-8"&gt;<br/>
+                  &lt;div class="input-group"&gt;&lt;input placeholder="  Busca uno o más productos, separándolos por coma" type="search" id="idSearch" ng-value="criterio" class="search form-control ng-pristine ng-untouched ng-valid ng-empty" ng-model="termino" autocomplete="off" ng-focus="onFocusSearch()" ng-change="updateSuggestions()" ng-entersuggestion="searchSugres(liselectedtext)" ng-exitsuggestions="" ng-navigatesuggestions="" value=""&gt; &lt;span class="input-group-btn srch-bg"&gt; &lt;button id="btnSearch" name="btnSearch" class="btn btn-lacomer1" type="button" ng-click="updateBoxAndSearch(liselectedtext); resetClickBTopSort()" style="height: 42px; margin-right: 20px;border-radius: 0px 10px 10px 0px;"&gt; &lt;i class="fa fa-search fa-2x"&gt;&lt;/i&gt; &lt;/button&gt; &lt;/span&gt;<br/>
+                  &lt;/div&gt;<br/>
+                  &lt;div id="summaryMain" class="summaryMain" style="display: none;"&gt;<br/>
+                   &lt;div class="summaryRelation"&gt;<br/>
+                    &lt;div id="summaryContent" class="row" style="margin-left: 10px;"&gt;&lt;!--Add items for search--&gt;<br/>
+                    &lt;/div&gt;<br/>
+                   &lt;/div&gt;<br/>
+                   &lt;div class="row sumamryCustomRowButton"&gt;<br/>
+                    &lt;div class="col-md-12"&gt;&lt;button id="btnSearchSummary" name="btnSearchSummary" class="btn btn-primary mt-10" ng-click="updateBoxAndSearch(liselectedtext);"&gt; &lt;span class="text-align-right"&gt;BUSCAR PRODUCTOS&lt;/span&gt; &lt;/button&gt;<br/>
+                    &lt;/div&gt;<br/>
+                   &lt;/div&gt;<br/>
+                  &lt;/div&gt;&lt;!-- /input-group --&gt;<br/>
+                  &lt;div class="resultados" ng-style="{display: hasSuggestions &amp;&amp; resultadosSug.length &amp;&amp; termino.length &gt; 0 ? 'block' : 'none'}" style="display: none;"&gt;<br/>
+                   &lt;div class="brelacionados"&gt;<br/>
+                    &lt;div class="busqueda"&gt;&lt;!-- ngRepeat: resSug in resultadosSug --&gt;<br/>
+                    &lt;/div&gt;<br/>
+                   &lt;/div&gt;<br/>
+                  &lt;/div&gt;&lt;input type="text" ng-model="categoryTermino" style="display: none;" class="ng-pristine ng-untouched ng-valid ng-empty"&gt;<br/>
+                 &lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+               &lt;/div&gt;<br/>
+              &lt;/search-bar&gt;<br/>
+             &lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+           &lt;/div&gt;&lt;!-- ngIf: windowWidth &gt;= 768 --&gt;&lt;ng-template ng-if="windowWidth &gt;= 768" class="ng-scope"&gt;<br/>
+            &lt;login-header type="desktop_version" data="{&quot;idPedido&quot;:&quot;0&quot;,&quot;idPedidoTmp&quot;:&quot;0&quot;,&quot;totalCarrito&quot;:0,&quot;totalCarritoPesos&quot;:&quot;0&quot;,&quot;hiddenTotArt&quot;:&quot;hidden&quot;,&quot;mostrarModalCambioSu&quot;:&quot;SI&quot;,&quot;listaCarrito&quot;:[],&quot;isEdicion&quot;:false}" ng-show="showHeader" class="ng-isolate-scope"&gt;<br/>
+             &lt;div class="hidden-xs col-sm-4 col-md-3 col-lg-3 header-top-right" ng-init="init();"&gt;<br/>
+              &lt;div class="ingresa"&gt;&lt;!-- ngIf: hayPedidoAbierto && clieId &gt; 0 --&gt;<br/>
+               &lt;div class="ingresa-icon"&gt;<br/>
+                &lt;div class="middle-cont"&gt;<br/>
+                 &lt;div class="middle-in"&gt;&lt;!-- ngIf: usuaIDDC &gt; 0 --&gt;&lt;!-- ngIf: usuaIDDC &gt; 0 && totalCarrito &gt; 0  --&gt; &lt;!-- ngIf: usuaIDDC &gt; 0 --&gt; &lt;!-- ngIf: clieId &gt; 0 --&gt; &lt;!-- ngIf: clieId &gt; 0 --&gt; &lt;!-- ngIf: clieId &lt;= 0 --&gt;&lt;a ng-if="clieId &lt;= 0" id="lnkLogin" class="menuLink lnkLogin ng-scope" ui-sref="login" href="#!/login"&gt; &lt;img id="imgLogin" alt="Ingresa a LaComer" ng-src="/lacomer/assets/images/lacomer/login.png" src="/lacomer/assets/images/lacomer/login.png"&gt; &lt;span&gt;Ingresa&lt;/span&gt; &lt;/a&gt;&lt;!-- end ngIf: clieId &lt;= 0 --&gt; &lt;!-- &lt;sucursal-select class="input-xlarge"&gt;&lt;/sucursal-select&gt; --&gt;<br/>
+                 &lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+               &lt;/div&gt;<br/>
+               &lt;div class="carshop-icon"&gt;<br/>
+                &lt;div class="middle-cont"&gt;<br/>
+                 &lt;div class="middle-in"&gt;&lt;a style="cursor: pointer;" ng-click="$parent.loadCarrito();"&gt; &lt;img id="carritoH" alt="Mi carrito" ng-src="/lacomer/assets/images/lacomer/carrito.png" src="/lacomer/assets/images/lacomer/carrito.png"&gt;<br/>
+                   &lt;div class="carshop-number hidden" id="carshop-number" style="cursor: pointer;"&gt;&lt;label class="carritoTotal ng-binding"&gt;0&lt;/label&gt;<br/>
+                   &lt;/div&gt;<br/>
+                   &lt;div class="tooltiptotal col-xs-12 arrow_box  hidden" id="tooltiptotal" style="cursor: pointer;"&gt;&lt;span class="carritoTotalCantidad ng-binding ng-hide" ng-show="carritoService.totalCarritoPesos != '0'"&gt;$0 M.N&lt;/span&gt;<br/>
+                   &lt;/div&gt;&lt;/a&gt;<br/>
+                 &lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+               &lt;/div&gt;<br/>
+              &lt;/div&gt;<br/>
+             &lt;/div&gt;<br/>
+            &lt;/login-header&gt;<br/>
+            &lt;sucursal-select class="input-xlarge"&gt;<br/>
+             &lt;div class="dropdown"&gt;<br/>
+              &lt;div id="idTituloSuc" ng-click="toggleSelect();" class="title ng-binding"&gt;<br/>
+               Estás en: La Comer Coyoacán &lt;span class="caret"&gt;&lt;/span&gt;<br/>
+              &lt;/div&gt;&lt;!--  usuaIDDC  ng-if="usuaIDDC &gt; 0" --&gt;<br/>
+              &lt;ul class="dropdown-menu"&gt;&lt;!-- #sucursales logos--&gt;<br/>
+               &lt;div id="sucursales-logo" class="row"&gt;<br/>
+                &lt;div id="sucursalesLogoOpts"&gt;&lt;!-- modificacion para img hotsale temp nar--&gt;<br/>
+                 &lt;div class="col-sm-1 col-md-1 col-lg-1"&gt;&lt;/div&gt;<br/>
+                 &lt;div class="col-sm-11 col-md-11 col-lg-11"&gt;&lt;!--  --&gt; &lt;!-- Sucursales La Comer --&gt;<br/>
+                  &lt;div class="col-sm-3 col-md-3 col-lg-3" style="cursor: pointer;"&gt;&lt;!-- inicia drop down menu--&gt;<br/>
+                   &lt;ul class="nav navbar-nav" id="menu-la-comer"&gt;<br/>
+                    &lt;li&gt;&lt;a class="p-0 backgroudMenuSucursal" ng-click="selectBrand('Comer');"&gt;<br/>
+                      &lt;div class="has_submenu_span"&gt;<br/>
+                       &lt;div class="has_submenu_span_in"&gt;&lt;img class="img-responsive" ng-src="/lacomer/assets/images/lacomer/logo.png" alt="lacomer-home-logo" src="/lacomer/assets/images/lacomer/logo.png"&gt; &lt;!-- ngIf: brandSelect == 'Comer' --&gt;&lt;img ng-if="brandSelect == 'Comer'" class="img-responsive list-sucursales ng-scope" align="middle" ng-src="/lacomer/assets/images/lacomer/flecha-select.png" alt="select-suc" src="/lacomer/assets/images/lacomer/flecha-select.png"&gt;&lt;!-- end ngIf: brandSelect == 'Comer' --&gt;<br/>
+                       &lt;/div&gt;<br/>
+                      &lt;/div&gt;&lt;/a&gt;&lt;/li&gt;<br/>
+                   &lt;/ul&gt;&lt;!-- fin drop down menu--&gt;<br/>
+                  &lt;/div&gt;&lt;!-- Sucursales Fresko --&gt;<br/>
+                  &lt;div class="col-sm-3 col-md-3 col-lg-3" style="cursor: pointer;"&gt;&lt;!-- inicia drop down menu--&gt;<br/>
+                   &lt;ul class="nav navbar-nav" id="menu-fresko"&gt;<br/>
+                    &lt;li&gt;&lt;a class="p-0 backgroudMenuSucursal" ng-click="selectBrand('Fresko');"&gt;<br/>
+                      &lt;div class="has_submenu_span"&gt;<br/>
+                       &lt;div class="has_submenu_span_in"&gt;&lt;img class="img-responsive" ng-src="/lacomer/assets/images/fresko/logo.png" alt="fresko-home-logo" src="/lacomer/assets/images/fresko/logo.png"&gt; &lt;!-- ngIf: brandSelect == 'Fresko' --&gt;<br/>
+                       &lt;/div&gt;<br/>
+                      &lt;/div&gt;&lt;/a&gt;&lt;/li&gt;<br/>
+                   &lt;/ul&gt;&lt;!-- fin drop down menu--&gt;<br/>
+                  &lt;/div&gt;&lt;!-- Sucursales CityMarket --&gt;<br/>
+                  &lt;div class="col-sm-3 col-md-3 col-lg-3" style="cursor: pointer;"&gt;&lt;!-- inicia drop down menu--&gt;<br/>
+                   &lt;ul class="nav navbar-nav" id="menu-market"&gt;<br/>
+                    &lt;li&gt;&lt;a class="p-0 backgroudMenuSucursal" ng-click="selectBrand('Market');"&gt;<br/>
+                      &lt;div class="has_submenu_span"&gt;<br/>
+                       &lt;div class="has_submenu_span_in"&gt;&lt;img class="img-responsive" ng-src="/lacomer/assets/images/city/logo.png" alt="city-home-logo" src="/lacomer/assets/images/city/logo.png"&gt; &lt;!-- ngIf: brandSelect == 'Market' --&gt;<br/>
+                       &lt;/div&gt;<br/>
+                      &lt;/div&gt;&lt;/a&gt;&lt;/li&gt;<br/>
+                   &lt;/ul&gt;&lt;!-- fin drop down menu--&gt;<br/>
+                  &lt;/div&gt;&lt;!-- Sucursales Sumesa --&gt;<br/>
+                  &lt;div class="col-sm-3 col-md-3 col-lg-3" style="cursor: pointer;"&gt;<br/>
+                   &lt;ul class="nav navbar-nav" id="menu-sumesa"&gt;<br/>
+                    &lt;li&gt;&lt;a class="p-0 backgroudMenuSucursal" ng-click="selectBrand('Sumesa');"&gt;<br/>
+                      &lt;div class="has_submenu_span"&gt;<br/>
+                       &lt;div class="has_submenu_span_in"&gt;&lt;img class="img-responsive" ng-src="/lacomer/assets/images/lacomer/logo_Sumesa.png" alt="sumesa-home-logo" src="/lacomer/assets/images/lacomer/logo_Sumesa.png"&gt; &lt;!-- ngIf: brandSelect == 'Sumesa' --&gt;<br/>
+                       &lt;/div&gt;<br/>
+                      &lt;/div&gt;&lt;/a&gt;&lt;/li&gt;<br/>
+                   &lt;/ul&gt;<br/>
+                  &lt;/div&gt;<br/>
+                 &lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+               &lt;/div&gt;<br/>
+               &lt;div class="row"&gt;<br/>
+                &lt;div class="col-sm-8 col-md-8 col-lg-8"&gt;<br/>
+                 &lt;div class="scroll-sucursales"&gt;<br/>
+                  &lt;ul class="col2-suc"&gt;&lt;!-- ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Tecnológico Toluca &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Altaria Aguascalientes &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Bosque Esmeralda &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Bosque Real &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer CDMX Sur &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Cabo San Lucas &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Cascada Los Cabos &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Coyoacán &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Del Valle &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Diana Cuernavaca &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer El Refugio Qro &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Estadio Qro &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Iguala &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Insurgentes &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Irapuato &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Iztapalapa Las Torres &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Juriquilla &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Lago Alberto &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Las Animas &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Lomas Anáhuac &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Manzanillo &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Morelia &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Nuevo Vallarta &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Olivar &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Pozuelos Guanajuato &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Puebla &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Pueblo Nuevo Qro &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer San Juan del Río &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer San Miguel de Allende &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Santa María La Ribera &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Tlalpan &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Torres de Satélite &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Tultitlán &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Uruapan &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Vallarta Fluvial &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Valle Dorado &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Villa Coapa &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="!sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" class="notranslate color-text-gray ng-binding ng-scope"&gt; &nbsp; La Comer Zaragoza Qro &lt;/span&gt;&lt;!-- end ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;&lt;!-- ngIf: suc.keyText == brandSelect --&gt;<br/>
+                   &lt;li ng-repeat="suc in allBrands | filter:brandSelect" ng-if="suc.keyText == brandSelect" class="ng-scope"&gt;&lt;a&gt; &lt;i ng-click="selectSucursal(suc.id,0);" ng-class="{'fa fa-map-marker' : true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" aria-hidden="true" style="padding-right: 4px;" data-toggle="tooltip" title="Ubicar sucursal" data-placement="right" class="fa fa-map-marker sucursal__destacada__comer"&gt;&lt;/i&gt; &lt;!-- ngIf: sucursales_destacadas.includes(suc.id) --&gt;&lt;span ng-if="sucursales_destacadas.includes(suc.id)" data-toggle="tooltip" title="Comprar aquí" data-placement="right" ng-click="validaEdicionPedido(suc.id);" ng-class="{ 'notranslate sucursal__destacada': true,<br/>
+										'sucursal__destacada__fresko': suc.keyText == 'Fresko',<br/>
+										'sucursal__destacada__comer': suc.keyText == 'Comer',<br/>
+										'sucursal__destacada__market': suc.keyText == 'Market'<br/>
+									}" class="ng-scope notranslate sucursal__destacada sucursal__destacada__comer"&gt; &nbsp;&nbsp;&nbsp;&lt;strong class="ng-binding"&gt;La Comer �?lamos Parque Qro&lt;/strong&gt; &lt;/span&gt;&lt;!-- end ngIf: sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;!-- ngIf: !sucursales_destacadas.includes(suc.id) --&gt;&nbsp; &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: suc.keyText == brandSelect --&gt;&lt;!-- end ngRepeat: suc in allBrands | filter:brandSelect --&gt;<br/>
+                  &lt;/ul&gt;<br/>
+                 &lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+                &lt;div class="col-sm-4 col-md-4 col-lg-4 scroll-sucursal-select"&gt;<br/>
+                 &lt;div class="row"&gt;<br/>
+                  &lt;div class="col-xs-12 col-md-12 col-lg-12 title-suc-selected"&gt;&lt;strong class="ng-binding"&gt;La Comer Coyoacán&lt;/strong&gt;<br/>
+                  &lt;/div&gt;<br/>
+                  &lt;div class="col-xs-12 col-md-12 col-lg-12"&gt;<br/>
+                   &lt;div class="col-xs-4" style="top: 25px;"&gt;<br/>
+                    &lt;strong&gt;Dirección&lt;/strong&gt;&nbsp;<br/>
+                   &lt;/div&gt;<br/>
+                   &lt;div class="col-xs-4"&gt;<br/>
+                    &lt;img class="img-responsive" width="35" ng-src="/lacomer/assets/images/lacomer/icono-geolocaliza.png" alt="location-logo" src="/lacomer/assets/images/lacomer/icono-geolocaliza.png"&gt;<br/>
+                   &lt;/div&gt;<br/>
+                   &lt;div class="col-xs-4 color-txt-km ng-binding"&gt;<br/>
+                   &lt;/div&gt;<br/>
+                  &lt;/div&gt;<br/>
+                  &lt;div class="col-xs-12 col-md-12 col-lg-12"&gt;<br/>
+                   &lt;br&gt;<br/>
+                   &lt;p class="p-text-dir ng-binding"&gt;MIGUEL ANGEL DE QUEVEDO 443, ROMERO DE TERREROS, 4310 COYOACAN, MEXICO, CIUDAD DE MÉXICO&lt;/p&gt;<br/>
+                   &lt;p&gt;&lt;button class="btn-comprar-aqui" ng-click="comprarAqui();"&gt;¡Deseo comprar aquí!&lt;/button&gt;&lt;/p&gt;<br/>
+                  &lt;/div&gt;<br/>
+                 &lt;/div&gt;<br/>
+                 &lt;div class="row text-center"&gt;<br/>
+                  &lt;div class="col-xs-12"&gt;<br/>
+                   &lt;div id="map" data-flag="1"&gt;<br/>
+                    &lt;img src="https://www.lacomer.com.mx/resourceSmartPhone/mapa_sucursal_287.jpg" alt="0" style="width: 100%;"&gt;<br/>
+                   &lt;/div&gt;&lt;!-- &lt;div&gt;<br/>
+<br/>
+						&lt;/div&gt; --&gt;<br/>
+                  &lt;/div&gt;<br/>
+                 &lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+               &lt;/div&gt;&lt;!-- / #sucursales logos--&gt;<br/>
+              &lt;/ul&gt;<br/>
+             &lt;/div&gt;<br/>
+            &lt;/sucursal-select&gt;<br/>
+           &lt;/ng-template&gt;&lt;!-- end ngIf: windowWidth &gt;= 768 --&gt; &lt;!-- ngIf: mostrarEncuesta && windowWidth &gt;= 768 && muestraEncDesktop --&gt;<br/>
+           &lt;div id="divBtnAlwaysOnWeb" style="position: absolute; right: -140px; transition-behavior: normal; transition-duration: 2s; transition-timing-function: linear; transition-property: right; display: block; top: 13rem; z-index: 5; cursor: pointer;" ng-if="mostrarEncuesta &amp;&amp; windowWidth &gt;= 768 &amp;&amp; muestraEncDesktop" class="ng-scope ng-animate ng-enter ng-enter-active" data-ng-animate="2"&gt;<br/>
+            &lt;div ng-click="showForm()" ng-mouseover="leftAnimation()" ng-mouseout="rightAnimation()"&gt;&lt;img id="imgBtnWayson1" ng-src="/lacomer/assets/images/lacomer/encuesta-wayson/btn_medallia_completo.png?000000527" alt="-always-on" src="/lacomer/assets/images/lacomer/encuesta-wayson/btn_medallia_completo.png?000000527"&gt;<br/>
+            &lt;/div&gt;<br/>
+           &lt;/div&gt;&lt;!-- end ngIf: mostrarEncuesta && windowWidth &gt;= 768 && muestraEncDesktop --&gt; &lt;!-- ngIf: mostrarEncuesta && windowWidth &lt; 768 && muestraEnc --&gt;<br/>
+          &lt;/div&gt;<br/>
+         &lt;/div&gt;&lt;!-- &lt;brand-header ng-show="showHeader"&gt;&lt;/brand-header&gt; --&gt;<br/>
+        &lt;/div&gt;&lt;!-- &lt;menu-header-collapsed ng-show="showHeader" ng-if="windowWidth &gt;= 768"&gt;&lt;/menu-header-collapsed&gt; --&gt; &lt;menu-header ng-show="showHeader" class="ng-isolate-scope"&gt;<br/>
+         &lt;ng-template ng-init="init()"&gt;<br/>
+          &lt;input type="hidden" id="articuloSeleccionadoNvaLista" value="" autocomplete="off"&gt; &lt;!-- Menu second part --&gt;<br/>
+          &lt;div class="menu"&gt;<br/>
+           &lt;div class="container menu3"&gt;<br/>
+            &lt;div class="navbar navbar-default row" role="navigation"&gt;<br/>
+             &lt;div class="navbar-header"&gt;&lt;button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#menu-collapse"&gt; &lt;span class="sr-only"&gt;Toggle navigation&lt;/span&gt; &lt;span class="icon-bar"&gt;&lt;/span&gt; &lt;span class="icon-bar"&gt;&lt;/span&gt; &lt;span class="icon-bar"&gt;&lt;/span&gt; &lt;/button&gt;<br/>
+             &lt;/div&gt;<br/>
+             &lt;div class="navbar-collapse collapse" id="menu-collapse"&gt;<br/>
+              &lt;div class="dropdown"&gt;&lt;!-- Left nav --&gt;<br/>
+               &lt;ul class="nav navbar-nav" id="menu-left"&gt;<br/>
+                &lt;li class="dropdown-submenu hidden-xs" id="abarrotes_menu" ng-class="menu_active" ng-mouseover="menu_open();" ng-mouseleave="menu_close();"&gt;&lt;a&gt;&lt;i class="fa ico_departamentos" aria-hidden="true"&gt;&lt;/i&gt;Departamentos&lt;/a&gt;<br/>
+                 &lt;div&gt;<br/>
+                  &lt;!-- class="dropdown-menu" --&gt;<br/>
+                  &lt;div id="menu_depto_cont"&gt;<br/>
+                   &lt;div id="menu_depto_in"&gt;<br/>
+                    &lt;div id="menu_scroll_out"&gt;<br/>
+                     &lt;div id="menu_scroll_in"&gt;&lt;!-- departamentos --&gt;<br/>
+                      &lt;div class="slimScrollDiv" style="position: relative; overflow: hidden; width: 292.5px; height: calc(-225px + 100vh);"&gt;<br/>
+                       &lt;ul id="menu_depto" class="" style="overflow: hidden; width: 292.5px; height: calc(-225px + 100vh);"&gt;&lt;!-- ngRepeat: dpto in departamentos_data | orderBy:'orden'  --&gt;<br/>
+                       &lt;/ul&gt;<br/>
+                       &lt;div class="slimScrollBar" style="background: rgb(44, 42, 41); width: 10px; position: absolute; top: 0px; opacity: 0.6; display: none; border-radius: 7px; z-index: 99; left: 1px; height: 549px;"&gt;&lt;/div&gt;<br/>
+                       &lt;div class="slimScrollRail" style="width: 10px; height: 100%; position: absolute; top: 0px; display: none; border-radius: 7px; background: rgb(245, 245, 245); opacity: 0.7; z-index: 90; left: 1px;"&gt;&lt;/div&gt;<br/>
+                      &lt;/div&gt;<br/>
+                     &lt;/div&gt;<br/>
+                    &lt;/div&gt;&lt;!-- pasillos --&gt;<br/>
+                    &lt;div id="menu_pasillo"&gt;&lt;!-- ngRepeat: dpto in departamentos_data | orderBy:'orden' --&gt;<br/>
+                    &lt;/div&gt;<br/>
+                   &lt;/div&gt;<br/>
+                  &lt;/div&gt;<br/>
+                 &lt;/div&gt;&lt;/li&gt;<br/>
+                &lt;li class="visible-xs-block" id="abarrotes_menu_mobile"&gt;<br/>
+                 &lt;div class="panel-group" id="accordionmain" role="tablist" aria-multiselectable="true"&gt;<br/>
+                  &lt;div class="panel panel-default"&gt;&lt;a class="collapse_a" role="button" data-toggle="#collapsemain" data-parent="#accordionmain" aria-expanded="false" aria-controls="collapsemain" ng-click="menu_open();"&gt;<br/>
+                    &lt;div class="panel-heading" role="tab" id="depto_collpase"&gt;<br/>
+                     &lt;h4 class="panel-title"&gt;&lt;i class="fa ico_departamentos" aria-hidden="true"&gt; &lt;/i&gt;Departamentos&lt;/h4&gt;<br/>
+                    &lt;/div&gt;&lt;/a&gt;<br/>
+                   &lt;div id="collapsemain" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingmain"&gt;<br/>
+                    &lt;div class="panel-body"&gt;<br/>
+                     &lt;div class="panel-group" id="submenu_collapse" role="tablist" aria-multiselectable="true"&gt;&lt;!-- departamentos --&gt; &lt;!-- ngRepeat: dpto in departamentos_data | orderBy:'orden' --&gt;<br/>
+                     &lt;/div&gt;<br/>
+                    &lt;/div&gt;<br/>
+                   &lt;/div&gt;<br/>
+                  &lt;/div&gt;<br/>
+                 &lt;/div&gt;&lt;/li&gt;<br/>
+                &lt;li&gt;&lt;a href="https://vasalsuperoalacomer.com/comer" target="_blank" rel="noopener noreferrer" class="ng-binding"&gt; &lt;i class="fa ico_sitios" aria-hidden="true"&gt; &lt;/i&gt; Sitios de Información &lt;/a&gt;&lt;/li&gt;&lt;!-- ngIf: !isUsuarioCC --&gt;<br/>
+                &lt;li ng-if="!isUsuarioCC" class="ng-scope"&gt;&lt;a ui-sref="wallet" class="ng-binding" href="#!/wallet"&gt; &lt;i class="fa ico_monederoh" aria-hidden="true"&gt; &lt;/i&gt; Monedero Naranja &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: !isUsuarioCC --&gt; &lt;!-- ngIf: menu_plus_active==1 --&gt;<br/>
+                &lt;li ng-if="menu_plus_active==1" class="ng-scope" style=""&gt;&lt;a ui-sref="comerPlus" class="ng-binding" href="#!/comerPlus"&gt; &lt;i class="fa ico_entucasaplus" aria-hidden="true"&gt; &lt;/i&gt; En tu casa Plus &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: menu_plus_active==1 --&gt; &lt;!-- ngIf: menu_comer_card_active ==1 --&gt;<br/>
+                &lt;li ng-if="menu_comer_card_active ==1" class="ng-scope" style=""&gt;&lt;a ui-sref="comercard" class="ng-binding" href="#!/la-comer-card-banamex"&gt; &lt;i class="fa ico_comercard" aria-hidden="true"&gt;&lt;/i&gt; La Comer Card &lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: menu_comer_card_active ==1 --&gt; &lt;!--sucursales--&gt;<br/>
+                &lt;li class="hidden"&gt;&lt;a href="" style="cursor:pointer;"&gt;&lt;i class="fa ico_recetas" aria-hidden="true"&gt;&lt;/i&gt; Recetas&lt;/a&gt;&lt;/li&gt;&lt;!-- ngRepeat: men in menus --&gt;&lt;!-- ngIf: menus!=null --&gt;<br/>
+                &lt;li ng-if="menus!=null" ng-repeat="men in menus" class="ng-scope"&gt;&lt;!-- ngIf: men.tipoMenu==1 --&gt;&lt;a ng-if="men.tipoMenu==1" ui-sref="pasillos({succId: sucursalActual.id, agruId: men.idDepartamento})" class="ng-binding ng-scope" href="#!/pasillos/287/1442"&gt; &lt;!-- ngIf: men.urlImagen != null --&gt;&lt;img ng-if="men.urlImagen != null" ng-src="https://www.lacomer.com.mx/resourceLacomer/imagenMenu/icons8-bruja-25.png" class="ng-scope" src="https://www.lacomer.com.mx/resourceLacomer/imagenMenu/icons8-bruja-25.png"&gt;&lt;!-- end ngIf: men.urlImagen != null --&gt; Spooky Season &lt;/a&gt;&lt;!-- end ngIf: men.tipoMenu==1 --&gt; &lt;!-- El formato si no existe, lo debería recuperar de los parametros de struts--&gt; &lt;!-- ngIf: men.tipoMenu==2 --&gt; &lt;!-- ngIf: men.tipoMenu==0 && !men.esInterna --&gt; &lt;!-- ngIf: men.tipoMenu==0 && men.esInterna --&gt;&lt;/li&gt;&lt;!-- end ngIf: menus!=null --&gt;&lt;!-- end ngRepeat: men in menus --&gt;<br/>
+               &lt;/ul&gt;<br/>
+               &lt;div class="col-md-2" id="google_translate_element" style="display:none"&gt;&lt;/div&gt;<br/>
+              &lt;/div&gt;<br/>
+              &lt;div id="totalSucursalesSelec"&gt;&lt;!--<br/>
+         	&lt;ul ng-if="abrirPedidos" class="nav navbar-nav navbar-right {{ isWizard ? 'hidden' : ''}}"&gt;<br/>
+             &lt;div class="nav navbar-nav navbar-right dropdown"&gt;<br/>
+               &lt;a ui-sref="orderList" class="btn navbar-header tienda" style="color: #fff;"&gt;<br/>
+                 Modifica tu pedido en curso<br/>
+               &lt;/a&gt;<br/>
+             &lt;/div&gt;<br/>
+           	&lt;/ul&gt;<br/>
+           	--&gt; &lt;!-- Right nav --&gt; &lt;!-- ngIf: windowWidth &lt; 768 --&gt;<br/>
+              &lt;/div&gt;&lt;!-- Left nav --&gt;<br/>
+             &lt;/div&gt;&lt;!--/.nav-collapse --&gt;<br/>
+            &lt;/div&gt;<br/>
+           &lt;/div&gt;&lt;!-- ************* H menu --&gt;<br/>
+           &lt;div id="hMenu" style="display:none"&gt;<br/>
+           &lt;/div&gt;&lt;!-- ************* H menu --&gt;<br/>
+          &lt;/div&gt;<br/>
+         &lt;/ng-template&gt;<br/>
+        &lt;/menu-header&gt;<br/>
+       &lt;/div&gt;<br/>
+      &lt;/div&gt;&lt;!--*********************************************** side menu ******************************--&gt; &lt;!-- sidenav--&gt;<br/>
+      &lt;div class="container"&gt;<br/>
+       &lt;div id="js-menu" class="menu-bg menu-container js-shift"&gt;<br/>
+        &lt;ul class="menu-category p-0"&gt;&lt;!-- Departamentos --&gt;<br/>
+         &lt;li class="menu-item menu-item-category js-menu-item"&gt;&lt;a href="" style="cursor:pointer;" ng-mouseenter="menu_dep_open_slide_show();"&gt; &lt;i class="fa ico_departamentos" aria-hidden="true"&gt;&lt;/i&gt; Departamentos &lt;i class="fa fa-angle-right  menu-item-icon menu-item-icon--hover"&gt;&lt;/i&gt; &lt;/a&gt; &lt;!-- menu 2do nivel--&gt; &lt;!-- ngIf: show_menu_slide --&gt; &lt;!-- / menu 2do nivel--&gt;&lt;/li&gt;&lt;!-- Sitios de información --&gt;<br/>
+         &lt;li class="menu-item menu-item-category js-menu-item hsitios" ng-mouseenter="menu_dep_open_slide_close();"&gt;&lt;a href="https://vasalsuperoalacomer.com/comer" target="_blank" rel="noopener noreferrer" class="ng-binding"&gt; &lt;i class="fa ico_sitios" aria-hidden="true"&gt; &lt;/i&gt; Sitios de Información &lt;/a&gt;&lt;/li&gt;<br/>
+         &lt;li class="menu-item menu-item-category js-menu-item hidden" ng-mouseenter="menu_dep_open_slide_close();"&gt;&lt;a href="" style="cursor:pointer;"&gt;&lt;i class="fa ico_recetas" aria-hidden="true"&gt;&lt;/i&gt; Recetas&lt;/a&gt;&lt;/li&gt;&lt;!-- ngRepeat: men in menus --&gt;<br/>
+         &lt;li ng-show="menus!=null" ng-repeat="men in menus" ng-mouseenter="menu_dep_open_slide_close();" class="menu-item menu-item-category js-menu-item ng-scope" style=""&gt;&lt;span class="menu-item"&gt; &lt;!-- ngIf: men.tipoMenu==1 --&gt;&lt;a ng-if="men.tipoMenu==1" ui-sref="pasillos({succId: sucursalActual.id, agruId: men.idDepartamento})" class="hover-menu-bg-highlight ng-binding ng-scope" href="#!/pasillos/287/1442"&gt; &lt;!--                  href="doHome.action?idDepartamentoHidden={{men.idDepartamento}}&amp;key={{men.nombreDepartamento}}&amp;succId={{sucursalActual.id}}&amp;succFmt={{sucursalActual.fmt}}&amp;opcion=pasillos&amp;agruId={{men.idDepartamento}}#!/pasillos" --&gt; &lt;!-- ngIf: men.urlImagen != null --&gt;&lt;img ng-if="men.urlImagen != null" ng-src="https://www.lacomer.com.mx/resourceLacomer/imagenMenu/icons8-bruja-25.png" class="ng-scope" src="https://www.lacomer.com.mx/resourceLacomer/imagenMenu/icons8-bruja-25.png"&gt;&lt;!-- end ngIf: men.urlImagen != null --&gt; Spooky Season &lt;/a&gt;&lt;!-- end ngIf: men.tipoMenu==1 --&gt; &lt;!-- El formato si no existe, lo debería recuperar de los parametros de struts--&gt; &lt;!-- ngIf: men.tipoMenu==2 --&gt; &lt;!-- ngIf: men.tipoMenu==0 && !men.esInterna --&gt; &lt;!-- ngIf: men.tipoMenu==0 && men.esInterna --&gt; &lt;/span&gt;&lt;/li&gt;&lt;!-- end ngRepeat: men in menus --&gt; &lt;!-- Tu sucursal --&gt;<br/>
+         &lt;li class="menu-item bg-tertiary" ng-mouseenter="menu_dep_open_slide_close();"&gt;&lt;a class="ng-binding"&gt; &lt;i class="fa fa-shopping-basket" aria-hidden="true"&gt;&lt;/i&gt; Estas en:&lt;br&gt;<br/>
+            La Comer Coyoacán &lt;/a&gt;&lt;/li&gt;<br/>
+        &lt;/ul&gt;<br/>
+       &lt;/div&gt;<br/>
+      &lt;/div&gt;&lt;!-- / #sidebar nav--&gt; &lt;!--*********************************************** /side menu ******************************--&gt;<br/>
+     &lt;/form&gt;<br/>
+     &lt;form name="ListaSrv" id="ListaSrv" action="" method="post" theme="simple" class="ng-pristine ng-valid"&gt;&lt;input type="hidden" name="op" value="1" autocomplete="off"&gt;&lt;!-- campo para poder direccionar a home --&gt; &lt;input type="hidden" name="mov" value="1" autocomplete="off"&gt; &lt;input type="hidden" name="subOpc" value="0" autocomplete="off"&gt; &lt;input type="hidden" name="ver" value="mislistas" autocomplete="off"&gt; &lt;input type="hidden" name="BeliminaLista" value="0" autocomplete="off"&gt; &lt;input type="hidden" name="listConsec" value="-1" autocomplete="off"&gt; &lt;input type="hidden" name="succFmt" value="100" autocomplete="off"&gt; &lt;input type="hidden" name="listDes" value="" autocomplete="off"&gt; &lt;input type="hidden" name="BagregaLista" value="" autocomplete="off"&gt; &lt;input type="hidden" name="icono" value="" autocomplete="off"&gt;<br/>
+     &lt;/form&gt;<br/>
+     &lt;div id="divProductosCarritoFront"&gt;&lt;/div&gt;<br/>
+    &lt;/section&gt;<br/>
+   &lt;/div&gt;&lt;!-- end ngIf: configReady --&gt; &lt;!-- header end --&gt; &lt;!-- banner start --&gt; &lt;!-- ngIf: configReady --&gt;&lt;!-- uiView: bannerState --&gt;<br/>
+   &lt;div ui-view="bannerState" ng-if="configReady" class="ng-scope"&gt;&lt;/div&gt;&lt;!-- end ngIf: configReady --&gt; &lt;!-- banner end --&gt; &lt;!-- ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;ng-template ng-repeat="seccion in secciones" ng-if="configReady" class="ng-scope"&gt;&lt;!-- ngIf: seccion == 'DEPARTAMENTOS' --&gt; &lt;!-- ngIf: seccion == 'DESTACADOS' --&gt; &lt;!-- ngIf: seccion == 'ENVIOS PATROCINADOS' --&gt; &lt;!-- ngIf: seccion == 'PEDIDOS EN CURSO' --&gt;<br/>
+    &lt;ng-template ng-if="seccion == 'PEDIDOS EN CURSO'" class="ng-scope"&gt;&lt;!-- destacados start --&gt; &lt;!-- uiView: ordersProgressState --&gt;<br/>
+     &lt;div ui-view="ordersProgressState" class="ng-scope" style=""&gt;&lt;/div&gt;&lt;!-- destacados end --&gt;<br/>
+    &lt;/ng-template&gt;&lt;!-- end ngIf: seccion == 'PEDIDOS EN CURSO' --&gt;<br/>
+   &lt;/ng-template&gt;&lt;!-- end ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;ng-template ng-repeat="seccion in secciones" ng-if="configReady" class="ng-scope"&gt;&lt;!-- ngIf: seccion == 'DEPARTAMENTOS' --&gt; &lt;!-- ngIf: seccion == 'DESTACADOS' --&gt; &lt;!-- ngIf: seccion == 'ENVIOS PATROCINADOS' --&gt;<br/>
+    &lt;ng-template ng-if="seccion == 'ENVIOS PATROCINADOS'" class="ng-scope"&gt;&lt;!-- destacados start --&gt; &lt;!-- uiView: promotionState --&gt;<br/>
+     &lt;div ui-view="promotionState" class="ng-scope" style=""&gt;&lt;/div&gt;&lt;!-- destacados end --&gt;<br/>
+    &lt;/ng-template&gt;&lt;!-- end ngIf: seccion == 'ENVIOS PATROCINADOS' --&gt; &lt;!-- ngIf: seccion == 'PEDIDOS EN CURSO' --&gt;<br/>
+   &lt;/ng-template&gt;&lt;!-- end ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;ng-template ng-repeat="seccion in secciones" ng-if="configReady" class="ng-scope"&gt;&lt;!-- ngIf: seccion == 'DEPARTAMENTOS' --&gt; &lt;!-- ngIf: seccion == 'DESTACADOS' --&gt; &lt;!-- ngIf: seccion == 'ENVIOS PATROCINADOS' --&gt; &lt;!-- ngIf: seccion == 'PEDIDOS EN CURSO' --&gt;<br/>
+   &lt;/ng-template&gt;&lt;!-- end ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;ng-template ng-repeat="seccion in secciones" ng-if="configReady" class="ng-scope"&gt;&lt;!-- ngIf: seccion == 'DEPARTAMENTOS' --&gt; &lt;!-- ngIf: seccion == 'DESTACADOS' --&gt;<br/>
+    &lt;ng-template ng-if="seccion == 'DESTACADOS'" class="ng-scope"&gt;&lt;!-- destacados start --&gt; &lt;!-- uiView: destacadosState --&gt;<br/>
+     &lt;div ui-view="destacadosState" class="ng-scope" style=""&gt;&lt;/div&gt;&lt;!-- destacados end --&gt;<br/>
+    &lt;/ng-template&gt;&lt;!-- end ngIf: seccion == 'DESTACADOS' --&gt; &lt;!-- ngIf: seccion == 'ENVIOS PATROCINADOS' --&gt; &lt;!-- ngIf: seccion == 'PEDIDOS EN CURSO' --&gt;<br/>
+   &lt;/ng-template&gt;&lt;!-- end ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;ng-template ng-repeat="seccion in secciones" ng-if="configReady" class="ng-scope"&gt;&lt;!-- ngIf: seccion == 'DEPARTAMENTOS' --&gt;<br/>
+    &lt;ng-template ng-if="seccion == 'DEPARTAMENTOS'" class="ng-scope"&gt;&lt;!-- departamentos start --&gt; &lt;!-- uiView: departmentState --&gt;<br/>
+     &lt;div ui-view="departmentState" class="ng-scope" style=""&gt;&lt;/div&gt;&lt;!-- departamentos end --&gt;<br/>
+    &lt;/ng-template&gt;&lt;!-- end ngIf: seccion == 'DEPARTAMENTOS' --&gt; &lt;!-- ngIf: seccion == 'DESTACADOS' --&gt; &lt;!-- ngIf: seccion == 'ENVIOS PATROCINADOS' --&gt; &lt;!-- ngIf: seccion == 'PEDIDOS EN CURSO' --&gt;<br/>
+   &lt;/ng-template&gt;&lt;!-- end ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;ng-template ng-repeat="seccion in secciones" ng-if="configReady" class="ng-scope"&gt;&lt;!-- ngIf: seccion == 'DEPARTAMENTOS' --&gt; &lt;!-- ngIf: seccion == 'DESTACADOS' --&gt; &lt;!-- ngIf: seccion == 'ENVIOS PATROCINADOS' --&gt; &lt;!-- ngIf: seccion == 'PEDIDOS EN CURSO' --&gt;<br/>
+   &lt;/ng-template&gt;&lt;!-- end ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt; &lt;!-- center start --&gt; &lt;!-- ngIf: configReady --&gt;&lt;!-- uiView: --&gt;<br/>
+   &lt;div ui-view="" ng-if="configReady" class="ng-scope"&gt;<br/>
+    &lt;link ng-href="/lacomer/css/lacomer/paginacion.css?000000527" rel="stylesheet" type="text/css" class="ng-scope" href="/lacomer/css/lacomer/paginacion.css?000000527"&gt;<br/>
+    &lt;link ng-href="/lacomer/css/lacomer/compras_anteriores.css?000000527" rel="stylesheet" type="text/css" class="ng-scope" href="/lacomer/css/lacomer/compras_anteriores.css?000000527"&gt;&lt;!-- uiView: banner --&gt;<br/>
+    &lt;div ui-view="banner" class="ng-scope"&gt;<br/>
+     &lt;!-- ngIf: bannerShow --&gt; &lt;!-- uiView: menuHall --&gt;<br/>
+     &lt;div ui-view="menuHall" class="ng-scope"&gt;&lt;/div&gt;&lt;!--<br/>
+&lt;div class="banner" ng-if="bannerShow"&gt;<br/>
+    &lt;section id="header_section"&gt;<br/>
+        &lt;a ng-init="initDesktop();" href="{{myBanner.promocion}}" ng-if="windowWidth &gt;= 768"&gt;<br/>
+            &lt;div id="header_section_img" ng-style="{'background-image':'url({{myBanner.url + myBanner.nombre}})'}"<br/>
+                 style="background-image:url('{{ myBanner.url + myBanner.nombre }}')"&gt;<br/>
+            &lt;/div&gt;<br/>
+        &lt;/a&gt;<br/>
+        &lt;div ng-init="initMobile();" ng-if="windowWidth &lt; 768"&gt;<br/>
+            &lt;div class="container"&gt;<br/>
+                &lt;div class="row"&gt;<br/>
+                    &lt;a href="{{myBanner.promocion}}"&gt;<br/>
+                        &lt;img class="img-responsive" ng-src="{{ myBanner.url + myBanner.nombre }}" alt=""&gt;<br/>
+                    &lt;/a&gt;<br/>
+                &lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+    &lt;/section&gt;<br/>
+&lt;/div&gt;<br/>
+&lt;div ui-view="menuHall"&gt;&lt;/div&gt;<br/>
+--&gt;<br/>
+    &lt;/div&gt;<br/>
+    &lt;div class="navigation ng-scope"&gt;<br/>
+     &lt;div class="container"&gt;&lt;!-- ngIf: !busquedaPromocion --&gt;<br/>
+      &lt;div id="departamentoList" ng-if="!busquedaPromocion" class="ng-scope"&gt;<br/>
+       &lt;ol class="breadcrumb"&gt;<br/>
+        &lt;li&gt;&lt;a ui-sref="home" style="cursor:pointer;" href="#!/home"&gt;Inicio&lt;/a&gt;&lt;/li&gt;&lt;!-- ngRepeat: crumb in breadcrumb --&gt;<br/>
+        &lt;li ng-repeat="crumb in breadcrumb" class="ng-scope"&gt;&lt;!-- ngIf: !$last --&gt;&lt;a ng-if="!$last" ui-sref="pasillos({succId: suc.id, agruId: crumb.id, agruVirtual: crumb.idAgrupacionVirtual})" style="cursor:pointer;" class="ng-binding ng-scope" href="#!/pasillos/287/1"&gt;Farmacia&lt;/a&gt;&lt;!-- end ngIf: !$last --&gt; &lt;!-- ngIf: $last --&gt;&lt;/li&gt;&lt;!-- end ngRepeat: crumb in breadcrumb --&gt;<br/>
+        &lt;li ng-repeat="crumb in breadcrumb" class="ng-scope"&gt;&lt;!-- ngIf: !$last --&gt; &lt;!-- ngIf: $last --&gt;&lt;span ng-if="$last" class="ng-binding ng-scope"&gt;Dolor&lt;/span&gt;&lt;!-- end ngIf: $last --&gt;&lt;/li&gt;&lt;!-- end ngRepeat: crumb in breadcrumb --&gt;<br/>
+       &lt;/ol&gt;<br/>
+      &lt;/div&gt;&lt;!-- end ngIf: !busquedaPromocion --&gt; &lt;!-- ngIf: busquedaPromocion --&gt;<br/>
+     &lt;/div&gt;<br/>
+    &lt;/div&gt;<br/>
+    &lt;div data-ng-controller="comboMisListas" data-ng-init="consultarMisListasUsuario();" class="ng-scope"&gt;<br/>
+     &lt;div class="container main-container ng-scope" ng-controller="comerCtrl"&gt;&lt;!-- ngIf: loaderSimple --&gt;<br/>
+      &lt;div ng-if="loaderSimple" class="text-center ng-scope"&gt;&lt;img ng-src="/lacomer/assets/images/lacomer/loading_v2.gif" alt="" src="/lacomer/assets/images/lacomer/loading_v2.gif"&gt;<br/>
+      &lt;/div&gt;&lt;!-- end ngIf: loaderSimple --&gt; &lt;!-- ngIf: vecArticulo != null && vecArticulo.length &gt; 0 --&gt;&lt;ng-template ng-if="vecArticulo != null &amp;&amp; vecArticulo.length &gt; 0" class="ng-scope" style=""&gt;<br/>
+       &lt;div class="row" id="rowItemsList"&gt;<br/>
+        &lt;form name="AgregaCarritoSrv" id="AgregaCarritoSrv" autocomplete="on" class="ng-pristine ng-valid"&gt;&lt;!-- ngRepeat: sac in productosCarrito --&gt; &lt;!-- Nuevos filtros GTGM 11/05/17 --&gt; &lt;!-- uiView: filter --&gt;<br/>
+         &lt;div ng-show="!loaderSimple" ui-view="filter" class="ng-scope ng-hide"&gt;<br/>
+          &lt;section id="filtro_busqueda" class="filtros-cont ng-scope"&gt;&lt;button class="filtrado-por" ng-click="resetFilter(); updateLastFilter(); filterItemsUpdate();" ng-class="{'filtros-activos' : !(optionsFilter.filterItems.rangoPrecio == -1  &amp;&amp; (optionsFilter.filterItems.marDes == '' || optionsFilter.filterItems.marDes == null || optionsFilter.filterItems.marDes == 'all')<br/>
+            &amp;&amp; optionsFilter.isOrderPrecioMayor == -1  &amp;&amp; optionsFilter.itemsPaginaSelect == 20)}"&gt; &lt;img ng-src="/lacomer/assets/images/ic_filtrar.png" alt="" src="/lacomer/assets/images/ic_filtrar.png"&gt; &lt;p class="filtrar-text ng-binding"&gt;Filtrado por&lt;/p&gt;&lt;/button&gt;<br/>
+           &lt;div class="filtros-container"&gt;<br/>
+            &lt;div class="filtros-container-item filtros-por-atributo"&gt;&lt;!-- ngIf: atributos && atributos.length &gt; 0 --&gt;<br/>
+            &lt;/div&gt;&lt;!-- ngIf: vecHijos.length &gt; 0 --&gt; &lt;!-- FILTRO DE PRECIO Y MARCA COMBINADOS --&gt;<br/>
+            &lt;div class="filtros-container-item"&gt;&lt;select name="filtroPrecio" id="filtroPrecio" ng-model="optionsFilter.filterItems.rangoPrecio" class="form-control-filter ng-pristine ng-untouched ng-valid ng-not-empty" convert-to-number="" ng-change="updateLastFilter(); filterItemsUpdate();" ng-class="{'activo': optionsFilter.filterItems.rangoPrecio !== -1}"&gt; &lt;option value="-1" selected&gt;Precio&lt;/option&gt; &lt;!-- ngRepeat: precio in preciosRango --&gt;&lt;option ng-repeat="precio in preciosRango" value="1" class="ng-binding ng-scope"&gt; $1 - $20 &lt;/option&gt;&lt;!-- end ngRepeat: precio in preciosRango --&gt;&lt;option ng-repeat="precio in preciosRango" value="2" class="ng-binding ng-scope"&gt; $21 - $50 &lt;/option&gt;&lt;!-- end ngRepeat: precio in preciosRango --&gt;&lt;option ng-repeat="precio in preciosRango" value="3" class="ng-binding ng-scope"&gt; $51 - $100 &lt;/option&gt;&lt;!-- end ngRepeat: precio in preciosRango --&gt;&lt;option ng-repeat="precio in preciosRango" value="4" class="ng-binding ng-scope"&gt; $101 - $200 &lt;/option&gt;&lt;!-- end ngRepeat: precio in preciosRango --&gt;&lt;option ng-repeat="precio in preciosRango" value="5" class="ng-binding ng-scope"&gt; $201 - $500 &lt;/option&gt;&lt;!-- end ngRepeat: precio in preciosRango --&gt;&lt;option ng-repeat="precio in preciosRango" value="6" class="ng-binding ng-scope"&gt; $501 - $1000 &lt;/option&gt;&lt;!-- end ngRepeat: precio in preciosRango --&gt; &lt;option value="-1"&gt;Mostrar todo&lt;/option&gt; &lt;/select&gt;<br/>
+            &lt;/div&gt;<br/>
+            &lt;div class="filtros-container-item"&gt;&lt;select name="filtroMarca" id="filtroMarca" ng-model="optionsFilter.filterItems.marDes" class="form-control-filter ng-pristine ng-untouched ng-valid ng-empty" ng-change="updateLastFilter(); filterItemsUpdate();" ng-class="{'activo': optionsFilter.filterItems.marDes !== '' &amp;&amp; optionsFilter.filterItems.marDes !== null &amp;&amp; optionsFilter.filterItems.marDes !== 'all'}"&gt; &lt;option value="" selected&gt;Marca&lt;/option&gt; &lt;!-- ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Alpharma" class="ng-binding ng-scope"&gt; Alpharma&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Apotex" class="ng-binding ng-scope"&gt; Apotex&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Armstrong" class="ng-binding ng-scope"&gt; Armstrong&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Atlantis" class="ng-binding ng-scope"&gt; Atlantis&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Bayer" class="ng-binding ng-scope"&gt; Bayer&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Carnot" class="ng-binding ng-scope"&gt; Carnot&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Cia Inte De Comercio" class="ng-binding ng-scope"&gt; Cia Inte De Comercio&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Concordia" class="ng-binding ng-scope"&gt; Concordia&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Consumer Health" class="ng-binding ng-scope"&gt; Consumer Health&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Eurofarma" class="ng-binding ng-scope"&gt; Eurofarma&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Farmacom" class="ng-binding ng-scope"&gt; Farmacom&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Gelubrin" class="ng-binding ng-scope"&gt; Gelubrin&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Genommalab" class="ng-binding ng-scope"&gt; Genommalab&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Glaxo" class="ng-binding ng-scope"&gt; Glaxo&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Grisi" class="ng-binding ng-scope"&gt; Grisi&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Grunenthal" class="ng-binding ng-scope"&gt; Grunenthal&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Haleon" class="ng-binding ng-scope"&gt; Haleon&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Ifa Celtics" class="ng-binding ng-scope"&gt; Ifa Celtics&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Kenvue" class="ng-binding ng-scope"&gt; Kenvue&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Liomont" class="ng-binding ng-scope"&gt; Liomont&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Mavi" class="ng-binding ng-scope"&gt; Mavi&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Medix" class="ng-binding ng-scope"&gt; Medix&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Nartex" class="ng-binding ng-scope"&gt; Nartex&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Novag Infancia" class="ng-binding ng-scope"&gt; Novag Infancia&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Novartis" class="ng-binding ng-scope"&gt; Novartis&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Pfizer" class="ng-binding ng-scope"&gt; Pfizer&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Pisa" class="ng-binding ng-scope"&gt; Pisa&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Reckitt Benckiser" class="ng-binding ng-scope"&gt; Reckitt Benckiser&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Sandoz" class="ng-binding ng-scope"&gt; Sandoz&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Sanfer" class="ng-binding ng-scope"&gt; Sanfer&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Schwabe Pharma" class="ng-binding ng-scope"&gt; Schwabe Pharma&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Senosiain Labs" class="ng-binding ng-scope"&gt; Senosiain Labs&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Siegfried Rhein" class="ng-binding ng-scope"&gt; Siegfried Rhein&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Suanca" class="ng-binding ng-scope"&gt; Suanca&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Takeda Pharmaceuticals" class="ng-binding ng-scope"&gt; Takeda Pharmaceuticals&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt;&lt;option ng-repeat="_marca in marcas" value="Valeant" class="ng-binding ng-scope"&gt; Valeant&lt;/option&gt;&lt;!-- end ngRepeat: _marca in marcas --&gt; &lt;option value="all"&gt;Mostrar todo&lt;/option&gt; &lt;/select&gt;<br/>
+            &lt;/div&gt;&lt;!-- FIN FILTRO DE PRECIO Y MARCA COMBINADOS --&gt;<br/>
+            &lt;div class="filtros-container-item"&gt;&lt;select name="filtroOrder" id="filtroOrder" class="form-control-filter ng-pristine ng-untouched ng-valid ng-not-empty" ng-model="optionsFilter.isOrderPrecioMayor" convert-to-number="" ng-change="updateLastFilter(); filterItemsUpdate();" ng-class="{'activo': optionsFilter.isOrderPrecioMayor !== -1}"&gt; &lt;option value="-1" selected&gt;Ordena por:&lt;/option&gt; &lt;option value="0"&gt;Menor a mayor precio&lt;/option&gt; &lt;option value="1"&gt;Mayor a menor precio&lt;/option&gt; &lt;option value="-1"&gt;Sin orden&lt;/option&gt; &lt;/select&gt;<br/>
+            &lt;/div&gt;<br/>
+            &lt;div class="filtros-container-filtro"&gt;&lt;select name="filtroMostrar" id="filtroMostrar" class="form-control-filter paginancion ng-pristine ng-untouched ng-valid ng-not-empty" ng-model="optionsFilter.itemsPaginaSelect" convert-to-number="" ng-change="updateLastFilter(); filterItemsUpdate();" ng-class="{'activo': optionsFilter.itemsPaginaSelect !== 20}"&gt; &lt;option value="20" selected&gt;Ver 20 por página&lt;/option&gt; &lt;option value="30"&gt;Ver 30 por página&lt;/option&gt; &lt;option value="40"&gt;Ver 40 por página&lt;/option&gt; &lt;/select&gt;<br/>
+            &lt;/div&gt;<br/>
+            &lt;div style="display:inline-block;"&gt;&lt;button class="btn btn-default pd-btn-mosaic-view-activo" data-toggle="tooltip" title="Vista Mosaico" data-placement="bottom" id="btn_mosaic_view" type="button" ng-click="f_view_products(true, 'view'); changeView(true);"&gt;&lt;/button&gt; &lt;button class="btn btn-default pd-btn-list-view-inactivo" data-toggle="tooltip" title="Vista Lista" data-placement="bottom" id="btn_list_view" type="button" ng-click="f_view_products(false, 'view'); changeView(false);"&gt;&lt;/button&gt;<br/>
+            &lt;/div&gt;<br/>
+           &lt;/div&gt;<br/>
+          &lt;/section&gt;<br/>
+         &lt;/div&gt;&lt;!-- Fin nuevos filtros listo--&gt; &lt;!-- Nuevo estilo articulos GTGM 11/05/17 --&gt; &lt;!-- ngIf: !loaderSimple --&gt;<br/>
+        &lt;/form&gt;<br/>
+       &lt;/div&gt;<br/>
+      &lt;/ng-template&gt;&lt;!-- end ngIf: vecArticulo != null && vecArticulo.length &gt; 0 --&gt; &lt;!-- ngIf: !(subProductos != null && subProductos.length &gt; 0) && !hideMessage --&gt;<br/>
+     &lt;/div&gt;<br/>
+    &lt;/div&gt;<br/>
+   &lt;/div&gt;&lt;!-- end ngIf: configReady --&gt; &lt;!-- center end --&gt;<br/>
+   &lt;div class="our_selection" style="margin:0"&gt;&lt;!-- ngIf: clieId &gt; 0 --&gt; &lt;!-- informacion start --&gt; &lt;!-- uiView: informationState --&gt;<br/>
+    &lt;div ui-view="informationState" class="ng-scope" style=""&gt;&lt;/div&gt;&lt;!-- informacion end --&gt;<br/>
+    &lt;div class="container main-container"&gt;&lt;!-- ngIf: clieId &gt; 0 && articulosSug != '' --&gt; &lt;!-- ngIf: clieId &lt;= 0 || articulosSug == '' --&gt;&lt;ng-template ng-if="clieId &lt;= 0 || articulosSug == ''" class="ng-scope" style=""&gt;<br/>
+      &lt;div id="container-v1" class="morePost row featuredPostContainer style2 globalPaddingTop "&gt;<br/>
+      &lt;/div&gt;<br/>
+     &lt;/ng-template&gt;&lt;!-- end ngIf: clieId &lt;= 0 || articulosSug == '' --&gt;<br/>
+     &lt;hr class="no-margin-top"&gt;<br/>
+     &lt;div class="width100 section-block "&gt;<br/>
+      &lt;div class="width100 section-block"&gt;<br/>
+      &lt;/div&gt;<br/>
+     &lt;/div&gt;<br/>
+    &lt;/div&gt;<br/>
+   &lt;/div&gt;&lt;!-- footer start --&gt; &lt;!-- ngIf: configReady --&gt;&lt;!-- uiView: footerState --&gt;<br/>
+   &lt;div ui-view="footerState" ng-if="configReady" class="ng-scope"&gt;<br/>
+    &lt;footer id="footer" class="ng-scope"&gt;&lt;!--<br/>
+    &lt;div id="temporada_izqf"&gt;&lt;/div&gt;<br/>
+    &lt;div id="temporada_derf"&gt;&lt;/div&gt;<br/>
+    --&gt;<br/>
+     &lt;div&gt;<br/>
+      &lt;div class="container"&gt;<br/>
+       &lt;div class="row"&gt;<br/>
+        &lt;div class="col-md-4"&gt;<br/>
+         &lt;div class="mt-30"&gt;<br/>
+          &lt;div id="contactanos"&gt;<br/>
+           &lt;h4&gt;Contáctanos&lt;/h4&gt;<br/>
+           &lt;div id="contactanosSucursales"&gt;&lt;a ui-sref="conocenos({tipoNombre: ''})" href="#!/conocenos/"&gt; &lt;img alt="recoger-en-tienda" class="recoger-en-tienda" ng-src="assets/images/lacomer/carrito/icono-recoger-tienda.png" src="assets/images/lacomer/carrito/icono-recoger-tienda.png"&gt; Sucursales &lt;/a&gt;<br/>
+           &lt;/div&gt;<br/>
+           &lt;div id="contactanosTelefono"&gt;&lt;img class="mr-5 mb-10 contacto phone" ng-src="/lacomer/assets/images/lacomer/carrito/icono-telefono.png" alt="teléfono" src="/lacomer/assets/images/lacomer/carrito/icono-telefono.png"&gt;Pide por teléfono al: &lt;a href="tel:8003777333"&gt;800 3777 333&lt;/a&gt;<br/>
+           &lt;/div&gt;<br/>
+           &lt;div id="contactanosEmail"&gt;&lt;img class="mr-5 contacto mail" ng-src="/lacomer/assets/images/lacomer/carrito/icono-correo.png" alt="email" src="/lacomer/assets/images/lacomer/carrito/icono-correo.png"&gt;&lt;a href="mailto:ayuda@lacomer.mx" target="_blank " rel="noopener noreferrer"&gt;ayuda@lacomer.mx&lt;/a&gt;<br/>
+           &lt;/div&gt;<br/>
+          &lt;/div&gt;<br/>
+          &lt;div id="social_cont"&gt;<br/>
+           &lt;h4&gt;Síguenos&lt;/h4&gt;<br/>
+           &lt;div&gt;<br/>
+            Conéctate con nosotros en nuestras redes sociales<br/>
+           &lt;/div&gt;<br/>
+           &lt;div id="social_icons"&gt;&lt;a href="https://www.facebook.com/LaComerOficial/?fref=ts" target="_blank" rel="noopener noreferrer"&gt;&lt;img ng-src="/lacomer/assets/images/s.png" alt="Facebook" class="contacto facebook" src="/lacomer/assets/images/s.png"&gt;&lt;/a&gt; &lt;a href="https://twitter.com/LaComerOficial" target="_blank" rel="noopener noreferrer"&gt;&lt;img ng-src="/lacomer/assets/images/s.png" alt="Twitter" class="contacto twitter" src="/lacomer/assets/images/s.png"&gt;&lt;/a&gt; &lt;a href="https://www.youtube.com/user/lacomer1" target="_blank" rel="noopener noreferrer"&gt;&lt;img ng-src="/lacomer/assets/images/s.png" alt="Youtube" class="contacto youtube" src="/lacomer/assets/images/s.png"&gt;&lt;/a&gt;<br/>
+           &lt;/div&gt;<br/>
+          &lt;/div&gt;<br/>
+         &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+        &lt;div class="col-md-5"&gt;<br/>
+         &lt;div class="mt-20"&gt;<br/>
+          &lt;div id="footer_links"&gt;<br/>
+           &lt;h4&gt;La Comer en tu casa&lt;/h4&gt;<br/>
+           &lt;ul&gt;<br/>
+            &lt;li&gt;&lt;a href="https://grupolacomer.com.mx/corporativo/nuestra-historia" target="_blank" rel="noopener noreferrer"&gt;Nosotros&lt;/a&gt;&lt;/li&gt;<br/>
+            &lt;li&gt;&lt;a href="https://www.lacomer.com.mx/bolsatrabajolacomer/" target="_blank" rel="noopener noreferrer"&gt;Bolsa de Trabajo&lt;/a&gt;&lt;/li&gt;<br/>
+            &lt;li&gt;&lt;a href="http://www.lacomer.com.mx/comercialMexicana/Inmobiliaria/inmobiliaria/plantilla_index.html" target="_blank " rel="noopener noreferrer"&gt;Inmobiliaria&lt;/a&gt;&lt;/li&gt;<br/>
+            &lt;li&gt;&lt;a href="http://www.provecomer.com.mx/htmlProvecomer/provecomer.html" target="_blank" rel="noopener noreferrer"&gt;Provecomer&lt;/a&gt;&lt;/li&gt;<br/>
+            &lt;li&gt;&lt;a ui-sref="pf" href="#!/pf"&gt;Preguntas frecuentes&lt;/a&gt;&lt;/li&gt;<br/>
+            &lt;li&gt;&lt;a href="https://grupolacomer.com.mx/corporativo/aviso-de-privacidad?_ga=2.182494560.738493140.1617835134-786819855.1614624811" target="_blank" rel="noopener noreferrer"&gt;Aviso de privacidad&lt;/a&gt;&lt;/li&gt;<br/>
+            &lt;li&gt;&lt;a href="https://vasalsuperoalacomer.com/comer/images/docs/2025/03-mar/PDF-Reciclaje-2024-Renueva.pdf" target="_blank" rel="noopener noreferrer"&gt;Sustentabilidad&lt;/a&gt;&lt;/li&gt;&lt;!-- ngIf: showInversionistas == true --&gt;<br/>
+            &lt;li ng-if="showInversionistas == true" class="ng-scope"&gt;&lt;a href="http://lacomerfinanzas.com.mx/" target="_blank" rel="noopener noreferrer"&gt;Inversionistas / Investor Relations&lt;/a&gt;&lt;/li&gt;&lt;!-- end ngIf: showInversionistas == true --&gt;<br/>
+            &lt;li&gt;&lt;a href="https://www.lacomer.com.mx/resourceLacomer/TerminosyCondiciones.pdf?20251002111050" target="_blank" rel="noopener noreferrer"&gt;Términos y condiciones&lt;/a&gt;&lt;/li&gt;<br/>
+            &lt;li&gt;&lt;a href="https://www.lacomer.com.mx/resourceLacomer/PoliticasDeCancelacion.pdf?" target="_blank" rel="noopener noreferrer"&gt;Políticas de cancelación&lt;/a&gt;&lt;/li&gt;<br/>
+            &lt;li&gt;&lt;a href="https://www.lacomer.com.mx/resourceLacomer/DecalogoDerechosConsumidor.pdf?1000000056" target="_blank" rel="noopener noreferrer"&gt;Decálogo derechos consumidor&lt;/a&gt;&lt;/li&gt;<br/>
+           &lt;/ul&gt;<br/>
+          &lt;/div&gt;<br/>
+          &lt;form id="capturaFrm" method="get" target="_blank" name="capturaFrm" action="{{ urlFacturacion }}" data-action="https://www.lacomer.com.mx/emision-cfdiwebangular/#/lacomer" accept-charset="ISO-8859-1" class="ng-pristine ng-valid"&gt;<br/>
+           &lt;div class="row"&gt;<br/>
+            &lt;div class="col-xs-8 col-sm-6"&gt;<br/>
+             &lt;div class="form-group"&gt;&lt;label for="parametro"&gt;Facturación electrónica&lt;/label&gt; &lt;input type="text" id="parametro" value="" name="parametro" class="form-control rfcFac" data-jq-watermark="processed" placeholder="Ingresa RFC"&gt;<br/>
+             &lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+            &lt;div class="col-xs-4 col-sm-6 mt-25 pl-0"&gt;&lt;input type="hidden" id="redirect" name="redirect" value="https://www.lacomer.com.mx/emision-cfdiwebangular/#/lacomer" autocomplete="off"&gt; &lt;input type="hidden" id="origenFactura" value="comercialmexicana" name="origen" autocomplete="off"&gt; &lt;input type="submit" class="btn btn-tertiary" value="Enviar" id="facturaboton" onclick="javascript:charsetSend();"&gt;<br/>
+            &lt;/div&gt;<br/>
+           &lt;/div&gt;<br/>
+          &lt;/form&gt;<br/>
+          &lt;div id="site-description"&gt;<br/>
+           &lt;p ng-bind-html="siteDescription" class="ng-binding"&gt;Gracias por su visita&lt;/p&gt;<br/>
+           &lt;p class="clearfix mt-20"&gt;&lt;a href="https://www.verisign.com/" target="_blank" rel="noopener noreferrer"&gt; &lt;img class="contacto verisign" ng-src="/lacomer/assets/images/s.png" alt="VeriSign Secured" src="/lacomer/assets/images/s.png"&gt; &lt;/a&gt;&lt;/p&gt;<br/>
+          &lt;/div&gt;<br/>
+         &lt;/div&gt;<br/>
+        &lt;/div&gt;&lt;newsletter class="ng-isolate-scope"&gt;<br/>
+         &lt;div id="newsletterContent"&gt;<br/>
+          &lt;div class="col-md-3"&gt;<br/>
+           &lt;div class="newsletter"&gt;<br/>
+            &lt;h4&gt;Suscríbete a nuestro newsletter&lt;/h4&gt;&lt;br&gt;<br/>
+            &lt;div class="form-group"&gt;&lt;label for="nombre"&gt;Nombre&lt;/label&gt; &lt;input type="text" class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" ng-model="nombre" id="nombre" name="nombre" placeholder="" maxlength="30"&gt;<br/>
+            &lt;/div&gt;<br/>
+            &lt;div class="form-group"&gt;&lt;label for="email"&gt;Email&lt;/label&gt; &lt;input type="text" class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" ng-model="email" id="email" name="email" placeholder="email@example.com" maxlength="30"&gt;<br/>
+            &lt;/div&gt;<br/>
+            &lt;div class="row"&gt;<br/>
+             &lt;div class="col-sm-6"&gt;&lt;button class="btn btn-tertiary btn-lg w-100" data-ng-click="getEnviarNewsletter()"&gt;Enviar&lt;/button&gt;<br/>
+             &lt;/div&gt;<br/>
+             &lt;div class="col-sm-6"&gt;&lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+           &lt;/div&gt;<br/>
+          &lt;/div&gt;<br/>
+         &lt;/div&gt;<br/>
+        &lt;/newsletter&gt;<br/>
+       &lt;/div&gt;<br/>
+      &lt;/div&gt;<br/>
+      &lt;div&gt;<br/>
+       &lt;form name="AgregaCarritoSrv2" id="AgregaCarritoSrv2" class="ng-pristine ng-valid"&gt;&lt;input type="hidden" name="linea" value="0" autocomplete="off"&gt; &lt;input type="hidden" name="boton" autocomplete="off"&gt; &lt;input type="hidden" name="succIdSelec" autocomplete="off"&gt; &lt;input type="hidden" name="pediCant" autocomplete="off"&gt; &lt;input type="hidden" name="peso" autocomplete="off"&gt; &lt;input type="hidden" name="unidad" autocomplete="off"&gt; &lt;input type="hidden" name="pasilloId" autocomplete="off"&gt; &lt;input type="hidden" name="artEquiv" autocomplete="off"&gt; &lt;input type="hidden" name="artEan" autocomplete="off"&gt; &lt;input type="hidden" name="artDes" autocomplete="off"&gt; &lt;input type="hidden" name="pediObsv" autocomplete="off"&gt; &lt;input type="hidden" name="tipo" autocomplete="off"&gt; &lt;input type="hidden" name="artPrven" autocomplete="off"&gt; &lt;input type="hidden" name="listConsec" autocomplete="off"&gt; &lt;input type="hidden" name="mov" value="1" autocomplete="off"&gt; &lt;input type="hidden" name="ver" value="detarticulo" autocomplete="off"&gt; &lt;input type="hidden" name="origen" value="detarticulo" autocomplete="off"&gt; &lt;input type="hidden" name="padreId" value="0" autocomplete="off"&gt; &lt;input type="hidden" name="path" value="0" autocomplete="off"&gt; &lt;input type="hidden" name="pathPadre" value="0" autocomplete="off"&gt; &lt;input type="hidden" name="totart" value="1" autocomplete="off"&gt; &lt;input type="hidden" name="subOpc" value="0" autocomplete="off"&gt; &lt;input type="hidden" name="bandAdmonConten" value="0" autocomplete="off"&gt;<br/>
+       &lt;/form&gt;<br/>
+      &lt;/div&gt;<br/>
+     &lt;/div&gt;<br/>
+    &lt;/footer&gt;<br/>
+    &lt;div id="chat_icon" class="ng-scope"&gt;<br/>
+     &lt;div onclick="myFunction()"&gt;&lt;!-- ngIf: windowWidth &gt;= 768 --&gt;&lt;img ng-if="windowWidth &gt;= 768" ng-src="/lacomer/assets/images/lacomer/chat.png" alt="LaComer-footer-chat" class="ng-scope" src="/lacomer/assets/images/lacomer/chat.png"&gt;&lt;!-- end ngIf: windowWidth &gt;= 768 --&gt; &lt;!-- ngIf: windowWidth &lt; 768 --&gt;<br/>
+     &lt;/div&gt;<br/>
+    &lt;/div&gt;<br/>
+    &lt;div id="copyrights" class="ng-scope"&gt;<br/>
+     &lt;div class="container"&gt;<br/>
+      &lt;div class="row"&gt;<br/>
+       &lt;div class="col-md-4"&gt;<br/>
+        &lt;p&gt;Copyright © La Comer. Todos los derechos reservados.&lt;/p&gt;<br/>
+       &lt;/div&gt;<br/>
+       &lt;div class="col-md-8"&gt;<br/>
+        &lt;div class="row"&gt;<br/>
+         &lt;div class="col-md-4"&gt;<br/>
+          &lt;p&gt;Bienvenidas las tarjetas:&lt;/p&gt;<br/>
+         &lt;/div&gt;<br/>
+         &lt;div class="col-md-8"&gt;<br/>
+          &lt;div class="d-inline-block"&gt;&lt;img width="100%" class="pull-right" ng-src="/lacomer/assets/images/tarjetasN_2.png" alt="Tarjetas-footer" src="/lacomer/assets/images/tarjetasN_2.png"&gt; &lt;!--<br/>
+                            &lt;img class="pull-right tarjeta" ng-src="{{context}}/{{brand.path['images']}}/paypal-logo.png"<br/>
+                                alt="{{nombreFormato}}-footer-PayPal"&gt;<br/>
+                            &lt;img class="pull-right tarjeta carnet" ng-src="{{context}}/assets/images/s.png"<br/>
+                                alt="Carnet"&gt;<br/>
+                            &lt;img class="pull-right tarjeta mastercard" ng-src="{{context}}/assets/images/s.png"<br/>
+                                alt="Mastercard"&gt;<br/>
+                            &lt;img class="pull-right tarjeta visa" ng-src="{{context}}/assets/images/s.png"<br/>
+                                alt="Visa"&gt;<br/>
+                            &lt;img class="pull-right tarjeta monedero" ng-src="{{context}}/assets/images/s.png"<br/>
+                                alt="Monedero Naranja"&gt;<br/>
+                            &lt;img class="pull-right tarjeta amex" ng-src="{{context}}/assets/images/s.png"<br/>
+                                alt="American Express"&gt;<br/>
+                                --&gt;<br/>
+          &lt;/div&gt;<br/>
+         &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+       &lt;/div&gt;<br/>
+       &lt;div hidden class="text-primary"&gt;<br/>
+        24/04/2019 1.0<br/>
+       &lt;/div&gt;<br/>
+      &lt;/div&gt;<br/>
+     &lt;/div&gt;<br/>
+    &lt;/div&gt;&lt;!-- ngIf: !showNoticePrivacy --&gt; &lt;brochures class="ng-scope ng-isolate-scope"&gt;<br/>
+     &lt;!-- ngIf: folletosSlide --&gt;<br/>
+     &lt;div id="folletos" ng-if="folletosSlide" class="ng-scope"&gt;&lt;!-- ngIf: windowWidth &gt;= 768 --&gt;<br/>
+      &lt;div id="folletosDesktop" class="row ng-scope" ng-if="windowWidth &gt;= 768"&gt;&lt;!-- abrir - cerrar --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 1 --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 1 --&gt; &lt;!-- folletos--&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 1 --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 2 --&gt;<br/>
+       &lt;div id="open2" class="abrefolleto ng-scope" ng-if="folletosSlide &amp;&amp; folletosSlide.length == 2"&gt;&lt;img style="cursor:pointer" onclick="openNav2()" ng-src="/lacomer/assets/images/lacomer/slide-folleto.png" alt="LaComer-footer-slide folleto" src="/lacomer/assets/images/lacomer/slide-folleto.png"&gt;<br/>
+       &lt;/div&gt;&lt;!-- end ngIf: folletosSlide && folletosSlide.length == 2 --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 2 --&gt;<br/>
+       &lt;div id="close2" ng-if="folletosSlide &amp;&amp; folletosSlide.length == 2" class="ng-scope"&gt;&lt;a href="javascript:void(0)" class="close" onclick="closeNav2()"&gt; &lt;img style="cursor:pointer" ng-src="/lacomer/assets/images/lacomer/slide-folletos-cierra.png" alt="LaComer-footer-slide folletos cierra" src="/lacomer/assets/images/lacomer/slide-folletos-cierra.png"&gt; &lt;/a&gt;<br/>
+       &lt;/div&gt;&lt;!-- end ngIf: folletosSlide && folletosSlide.length == 2 --&gt; &lt;!-- folletos--&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 2 --&gt;<br/>
+       &lt;div id="mySidenav2" class="row sidenav ng-scope" ng-if="folletosSlide &amp;&amp; folletosSlide.length == 2"&gt;&lt;!-- ngRepeat: fol in folletosSlide --&gt;<br/>
+        &lt;div class="col-xs-6 col-md-6 ng-scope" ng-repeat="fol in folletosSlide"&gt;&lt;!-- ngIf: fol.interna=='0' --&gt;&lt;a ng-click="openLink(getURL(fol));" ng-if="fol.interna=='0'" style="cursor: pointer !important;" class="ng-scope"&gt; &lt;img ng-src="https://www.lacomer.com.mx/resourceLacomer/web/imagenFolletoDinamico/20250930_752_LC_portada_Jun_1.jpg" class="w-100" alt="LaComer-footer-20250930_752_LC_portada_Jun_1.jpg" src="https://www.lacomer.com.mx/resourceLacomer/web/imagenFolletoDinamico/20250930_752_LC_portada_Jun_1.jpg"&gt; &lt;/a&gt;&lt;!-- end ngIf: fol.interna=='0' --&gt; &lt;!-- ngIf: fol.interna=='1' --&gt;<br/>
+        &lt;/div&gt;&lt;!-- end ngRepeat: fol in folletosSlide --&gt;<br/>
+        &lt;div class="col-xs-6 col-md-6 ng-scope" ng-repeat="fol in folletosSlide"&gt;&lt;!-- ngIf: fol.interna=='0' --&gt;&lt;a ng-click="openLink(getURL(fol));" ng-if="fol.interna=='0'" style="cursor: pointer !important;" class="ng-scope"&gt; &lt;img ng-src="https://www.lacomer.com.mx/resourceLacomer/web/imagenFolletoDinamico/20250924_743_LC_portada_1.png" class="w-100" alt="LaComer-footer-20250924_743_LC_portada_1.png" src="https://www.lacomer.com.mx/resourceLacomer/web/imagenFolletoDinamico/20250924_743_LC_portada_1.png"&gt; &lt;/a&gt;&lt;!-- end ngIf: fol.interna=='0' --&gt; &lt;!-- ngIf: fol.interna=='1' --&gt;<br/>
+        &lt;/div&gt;&lt;!-- end ngRepeat: fol in folletosSlide --&gt;<br/>
+       &lt;/div&gt;&lt;!-- end ngIf: folletosSlide && folletosSlide.length == 2 --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 3 --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 3 --&gt; &lt;!-- folletos--&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 3 --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 4 --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 4 --&gt; &lt;!-- folletos--&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 4 --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 5 --&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 5 --&gt; &lt;!-- folletos--&gt; &lt;!-- ngIf: folletosSlide && folletosSlide.length == 5 --&gt;<br/>
+      &lt;/div&gt;&lt;!-- end ngIf: windowWidth &gt;= 768 --&gt; &lt;!-- ngIf: windowWidth &lt; 768 --&gt;<br/>
+     &lt;/div&gt;&lt;!-- end ngIf: folletosSlide --&gt;<br/>
+    &lt;/brochures&gt;<br/>
+   &lt;/div&gt;&lt;!-- end ngIf: configReady --&gt; &lt;!-- footer end --&gt; &lt;!-- ngIf: clieId &lt;= 0 && isGeolocalizacion --&gt;&lt;ng-template ng-if="clieId &lt;= 0 &amp;&amp; isGeolocalizacion" class="ng-scope" style=""&gt;&lt;!-- uiView: geolocationState --&gt;<br/>
+    &lt;div ui-view="geolocationState" class="ng-scope" style=""&gt;&lt;/div&gt;<br/>
+   &lt;/ng-template&gt;&lt;!-- end ngIf: clieId &lt;= 0 && isGeolocalizacion --&gt; &lt;!-- ngIf: isCortinilla --&gt;<br/>
+  &lt;/section&gt;&lt;!--script src="https://unpkg.com/angularjs-jwt"<br/>
+    integrity="sha256-s3NNi/7BnuyWZk5kEE+vdiclyMomjpfJGsGprR5UwOM=" crossorigin="anonymous"&gt;&lt;/script--&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-mask/1.8.7/mask.min.js"&gt;&lt;/script&gt;<br/>
+  &lt;script src="assets/libs/angularjs-jwt-0.0.6/lib/index.js" type="text/javascript"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-router/1.0.29/angular-ui-router.min.js" integrity="sha384-D6m0ZotgOv7EMgZdDmHN5vGrrwZ/MrpPEJg/nvNdzsiuiz6NxSQ0ji/9xWfmClXV" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdn.jsdelivr.net/angular.youtube-embed/1.7.10/ng-youtube-embed.min.js" integrity="sha256-gufLE+atSSM+dvzNTolY2Wm+iK/6JPZWXkaekwpilRY=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/URI.js/1.13.2/URI.min.js" integrity="sha256-ykIoiM0wWa92RH/OQxJ56on2f6tRzRIv+fvBXrlLnnY=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment-with-locales.min.js" integrity="sha256-/ioiJhI6NkoUDkSyBru7JZUGXGQhdml6amBC3ApTf5A=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.6/js/bootstrap.min.js" integrity="sha256-KXn5puMvxCw+dAYznun+drMdG1IFl3agK0p/pqT9KAo=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-modal/2.2.5/js/bootstrap-modalmanager.min.js" integrity="sha256-9Z0ChIseThCRUb8FcZCnzvgrkxOwj1zaO3flUwgSQG0=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/js/bootstrap-datetimepicker.min.js" integrity="sha256-5YmaxAwMjIpMrVlK84Y/+NjCpKnFYa8bWWBbUHSBGfU=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.smartmenus/1.1.0/jquery.smartmenus.min.js" integrity="sha256-L+Zo9Q4bGfdY06BqwMYLDoacazH6GrQxkLavPdT0a44=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.smartmenus/1.1.0/addons/bootstrap/jquery.smartmenus.bootstrap.min.js" integrity="sha256-yQjrAGXVhM4+j4+qFh1W4wg7dPC3IjJ9BId2RO3peEY=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.smartmenus/1.1.0/addons/keyboard/jquery.smartmenus.keyboard.min.js" integrity="sha256-s1xqBJ0LFHg0E4TK8mJ3YnvvIjGGaIgMb5VQzBMqSsk=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jQuery-slimScroll/1.3.8/jquery.slimscroll.min.js" integrity="sha256-qE/6vdSYzQu9lgosKxhFplETvWvqAAlmAuR+yPh/0SI=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.nanoscroller/0.8.5/javascripts/jquery.nanoscroller.min.js" integrity="sha256-PZ5hVPzBFyaJqOVkOryxREjkMR6ke5nCdHLUJi/WQl4=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.0.6/jquery.mousewheel.min.js" integrity="sha256-yBBDkBFfkrJwA7Hk5QPvWTQ8z+9KwZdRCTVE6M+uriY=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/2.8.2/jquery.mCustomScrollbar.min.js" integrity="sha256-LYSEvcYA+RAjvQKCTBuxhJtX8WHClT2O/RNBnoBAuoI=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.cycle2/20140216/jquery.cycle2.min.js" integrity="sha256-aOqeGUxlSzuzTXTzccO1knuWdSJqGjWwTAMN6fRkk2g=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-parallax/1.1.3/jquery-parallax-min.js" integrity="sha256-+r9MHvpJMAqVrQNi6Qu29BYePHsoPhwt/FGxeaNkY7I=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js" integrity="sha256-rD86dXv7/J2SvI9ebmNi5dSuQdvzzrrN2puPca/ILls=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.compatibility.min.js" integrity="sha256-6qGJ9nWqDpK6R/JSalhtI/jbTcbKE3tcFyAUTsMGlCo=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.1/owl.carousel.min.js" integrity="sha256-23g7zdnqzafxt43JVufB7ItjIR2w7KmJyuoTcRJbOpg=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-touchspin/4.2.5/jquery.bootstrap-touchspin.min.js" integrity="sha256-h5WIHC26w8nPP2s/6Ke+pk1qbWeaMKrO3NX0o5I19Rs=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/pace/0.4.17/pace.min.js" integrity="sha256-5iLtWDZnFCR58mWCx19atNxHclE93yoLP6/GFhxNv+k=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-bootstrap/2.5.0/ui-bootstrap-tpls.min.js" integrity="sha256-tyfWW2LtJQNI+l3F0h6xDV/ij6Mfn8lwSKHWOsmEgXM=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/UAParser.js/0.7.31/ua-parser.min.js" integrity="sha384-2uojH35C3QGTpGdEOY7Ng0dQWNNE2C92bl9M5nUjU6lHkIEOwENq7EpWYGtGiZPe" crossorigin="anonymous" referrerpolicy="no-referrer"&gt;&lt;/script&gt;<br/>
+  &lt;script src="assets/libs/angular-qr-0.2.0/lib/qrcode.js" type="text/javascript"&gt;&lt;/script&gt;<br/>
+  &lt;script src="assets/libs/angular-qr-0.2.0/src/angular-qr.js" type="text/javascript"&gt;&lt;/script&gt;&lt;!-- IE10 viewport hack for Surface/desktop Windows 8 bug --&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/aes.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/fixes/ie10-viewport-bug-workaround.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/jquery.elevatezoom.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/jquery/jquery.zoom.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/pnotify.custom.min.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs//modernizr-custom.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?v=3.34&amp;key=AIzaSyDCeseQdta9ZNSAEO_csz6M3jwr0B-g8yY&amp;libraries=places&amp;callback=angular.noop" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-i18n/1.8.2/angular-locale_es-mx.min.js" integrity="sha384-3sMNg8y/IIdrPJ6wTsC4WOQAMCcXGekg2GOk5cdyXaC8P/Kz4v0EFuh6xjt0zrsM" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+  function loadSettings(settings) {<br/>
+    (settings||[]).forEach(function(s) {<br/>
+      window[Object.keys(s)[0]] = s[Object.keys(s)[0]];<br/>
+    })<br/>
+  }<br/>
+&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="/lacomer/js/main.min.js?000000527"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="https://www.lacomer.com.mx/lacomer-api/api/v1/public/parametros-grales/serchengine/configuration?callback=loadSettings&amp;000000527"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="/lacomer/js/ng-config.js?000000527"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="/lacomer/js/ng-rec-config.js?000000527"&gt;&lt;/script&gt;&lt;!-- Se remueve tag pingdom --&gt;<br/>
+  &lt;script type="text/javascript" id="" charset=""&gt;dataLayer.push({event:"gtm.js"});&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" id="" charset=""&gt;!function(d,g,e){d.TiktokAnalyticsObject=e;var a=d[e]=d[e]||[];a.methods="page track identify instances debug on off once ready alias group enableCookie disableCookie".split(" ");a.setAndDefer=function(b,c){b[c]=function(){b.push([c].concat(Array.prototype.slice.call(arguments,0)))}};for(d=0;d&lt;a.methods.length;d++)a.setAndDefer(a,a.methods[d]);a.instance=function(b){b=a._i[b]||[];for(var c=0;c&lt;a.methods.length;c++)a.setAndDefer(b,a.methods[c]);return b};a.load=function(b,c){var f="https://analytics.tiktok.com/i18n/pixel/events.js";<br/>
+a._i=a._i||{};a._i[b]=[];a._i[b]._u=f;a._t=a._t||{};a._t[b]=+new Date;a._o=a._o||{};a._o[b]=c||{};c=document.createElement("script");c.type="text/javascript";c.async=!0;c.src=f+"?sdkid\x3d"+b+"\x26lib\x3d"+e;b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(c,b)};a.load("CHRLGKJC77U4209V0NBG");a.page()}(window,document,"ttq");&lt;/script&gt;&lt;iframe height="0" width="0" style="display: none; visibility: hidden;"&gt;&lt;/iframe&gt;<br/>
+  &lt;script id="" text="" charset="" type="text/javascript" src="https://www.artfut.com/static/tagtag.min.js?campaign_code=a3f98c12b7"&gt;&lt;/script&gt;<br/>
+  &lt;div id="batBeacon189245080856" style="width: 0px; height: 0px; display: none; visibility: hidden;"&gt;<br/>
+   &lt;img id="batBeacon279201025520" width="0" height="0" alt="" src="https://bat.bing.com/action/0?ti=97132551&amp;tm=gtm002&amp;Ver=2&amp;mid=153d31be-39c5-4dd3-afd1-428675b0ee8f&amp;bo=1&amp;sid=1603a7609fa911f0aace6d25cdff125b&amp;vid=1603d9e09fa911f0a45de3e48ddbe2b7&amp;vids=1&amp;msclkid=N&amp;uach=pv%3D19.0.0&amp;pi=918639831&amp;lg=es-ES&amp;sw=1536&amp;sh=960&amp;sc=24&amp;nwd=1&amp;tl=La%20Comer%20%7C%20Tienda%20en%20L%C3%ADnea&amp;kw=La%20Comer,%20Comercial%20Mexicana,%20ComercialMexicana,%20Tienda,%20Departamentos,%20Abarrotes,%20Alimentos,%20Variedad,%20%20Calidad,%20Promociones,%20Productos,%20Frutas%20y%20verduras,%20Carnes,%20Electr%C3%B3nica,%20Electrodom%C3%A9sticos,%20Precio,%20Supermercado,%20Super,%20Ofertas,%20Compra%20en%20l%C3%ADnea,%20Haz%20tu%20pedido,%20Entrega%20a%20domicilio,%20Servicio%20a%20domicilio,%20Ecommerce,%20La%20Comer%20en%20tu%20casa,%20Tarjeta%20de%20puntos,%20Consumibles,%20Martes%20de%20Carne,%20Mi%C3%A9rcoles%20de%20Plaza,%20D%C3%B3nde%20comprar,%20Pago%20de%20servicios,%20Tarjeta,%20Puntos%20PayBack&amp;p=https%3A%2F%2Fwww.lacomer.com.mx%2Flacomer%2F%23!%2Fhome%3FsuccId%3D287%26succFmt%3D100&amp;r=&amp;lt=1119&amp;evt=pageLoad&amp;sv=2&amp;cdb=AQAQ&amp;rn=359247" style="width: 0px; height: 0px; display: none; visibility: hidden;"&gt;<br/>
+  &lt;/div&gt;<br/>
+  &lt;script type="text/javascript" id="" charset=""&gt;var cookie_name="deduplication_cookie",days_to_store=30,deduplication_cookie_value="admitad",channel_name="utm_source";getSourceParamFromUri=function(){var a=channel_name+"\x3d([^\x26]+)";a=new RegExp(a);return(a.exec(document.location.search)||[])[1]||""};filter=function(a){for(var b=[],c=0;c&lt;a.length;c++)a[c].length&gt;3&&b.push(a[c]);return b};getSecondLevelDomain=function(a){return a=filter(a.split(".")).pop()};<br/>
+getSourceCookie=function(){var a=document.cookie.match(new RegExp("(?:^|; )"+cookie_name.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g,"\\$1")+"\x3d([^;]*)"));return a?decodeURIComponent(a[1]):void 0};<br/>
+setSourceCookie=function(){if(!document.referrer.includes(getSecondLevelDomain(document.location.host))){var a=getSourceParamFromUri(),b=(new URL(document.location)).searchParams;if(!b.get(channel_name)&&b.get("gclid"))a="advAutoMarkup";else if(!a)return;b=days_to_store*864E5;b=new Date(b+ +new Date);a=cookie_name+"\x3d"+a+"; path\x3d/; expires\x3d"+b.toGMTString();b=location.host;b=b.split(".");b[0]==="www"&&b.shift();b=b.join(".");document.cookie=a+"; domain\x3d."+b;document.cookie=a}};setSourceCookie();&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://resources.digital-cloud-west.medallia.com/wdcwest/304328/onsite/generic1753631488503.js" charset="UTF-8"&gt;&lt;/script&gt;<br/>
+  &lt;style title="MDigital_animationStyle"&gt;&lt;/style&gt;<br/>
+ &lt;/body&gt;<br/>
+&lt;/html&gt;</code></pre></div></body></html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>Screenshots</title>
+
+<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="57x57" href="apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css">
+<!-- JQuery -->
+<script type="text/javascript" src="scripts/jquery-1.11.1.min.js"></script><!-- Required Stylesheets -->
+<link href="bootstrap-treeview/dist/bootstrap-treeview.min.css" rel="stylesheet">
+
+<!-- Required Javascript -->
+<script src="bootstrap-treeview/dist/bootstrap-treeview.min.js"></script><!-- DataTables -->
+<link type="text/css" href="datatables/1.13.1/datatables.min.css" rel="stylesheet" />
+<script type="text/javascript" src="datatables/1.13.1/datatables.min.js"></script>
+<script type="text/javascript" src="datatables/1.13.1/time-elapsed-dhms.js"></script>
+
+<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+
+<script>
+    jQuery.fn.dataTable.ext.type.order['time-elapsed-dhms-pre'] = function(data) {
+
+        var matches = data.match(/^(\d+(?:\.\d+)?)\s*([a-z]+)/i);
+        var multipliers = {
+            ms: 1,
+            s: 1000,
+            m: 60000,
+            h: 3600000,
+            d: 86400000
+        };
+
+        if (matches) {
+            var multiplier = multipliers[matches[2].toLowerCase()];
+            return parseFloat(matches[1]) * multiplier;
+        } else {
+            return -1;
+        };
+    };
+</script>
+<link rel="stylesheet" href="css/core.css"/>
+<link rel="stylesheet" href="css/link.css"/>
+<link type="text/css" media="screen" href="css/screen.css" rel="Stylesheet"/>
+<!--CHART.JS-->
+<script src="chartjs/chart.js"></script>
+<script src="chartjs/chartjs-plugin-datalabels@2.0.0"></script>
+<script src="chartjs/patternomaly.min.js"></script>
+<script>
+    // Register the plugin to all charts:
+    Chart.register(ChartDataLabels);
+</script>
+<!-- Nivo Slider -->
+<link rel="stylesheet" href="nivo-slider/3.2/nivo-slider.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="nivo-slider/3.2/themes/default/default.css" type="text/css" media="screen" />
+<script src="nivo-slider/3.2/jquery.nivo.slider.pack.js" type="text/javascript"></script>
+
+    <script type="text/javascript">
+
+        function getUrlVars() {
+            var vars = {};
+            var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function (m, key, value) {
+                vars[key] = value;
+            });
+            return vars;
+        }
+
+        var screenshotIndex = getUrlVars()["screenshot"];
+
+        $(window).load(function () {
+            $('#slider').nivoSlider({
+                startSlide: screenshotIndex,
+                effect: 'fade',
+                animSpeed: 200,
+                manualAdvance: true
+            });
+        });
+
+        $(window).keydown(function(e) {
+            switch(e.which) {
+                case 37:
+                    $('a.nivo-prevNav').click();
+                    break;
+                case 39:
+                    $('a.nivo-nextNav').click();
+                    break;
+            }
+        });
+    </script>
+
+</head>
+
+<body>
+<div id="topheader">
+    <div id="topbanner">
+        <div id="logo"><a href="index.html"><img src="images/serenity-logo.png" border="0"/></a></div>
+        <div id="projectname-banner" style="float:right">
+            <span class="projectname">
+                <span class="projecttitle">Serenity BDD Report</span>
+                <span class="projectsubtitle"></span>
+            </span>
+        </div>
+    </div>
+</div>
+
+<div class="middlecontent">
+    <div id="contenttop">
+        <div class="middlebg">
+            <span class="breadcrumbs">
+                <a href="index.html">Home</a>
+                > <span class="truncate-40"><a
+                    href="72b6fa58ae9dd0f0416723e54cad8ea3cd34f75735ea0d977030a3cbc40c2296.html">: Me Encunetro En La Pagina De La Comer</a></span>
+                > <span class="truncate-60"><a
+                    href="b644bd93d91d987dc3dd9ce8d8aab3a25099f59ed6dc71670c4f19faca1e1204.html">Quiero ingresar a la web </a></span>
+                > Screenshots
+            </span>
+        </div>
+        <div class="rightbg"></div>
+    </div>
+
+    <div class="clr"></div>
+
+    <!--/* starts second table*/-->
+<div>
+    <ul class="nav nav-tabs" role="tablist">
+        <li class="active">
+            <a href="#"><i class="bi bi-journal-check"></i> Overall Test Results</a>
+        </li>
+        <li >
+            <a href="capabilities.html"><i class="bi bi-journal-text"></i> Requirements</a>
+        </li>
+        <li >
+            <a href="576946480b52ad056d6f5bddf874399c83582ecf90963cc074a14c70580e7d9f.html"><i class="bi bi-chat-text"></i> Features</a>
+        </li>
+    </ul>
+    <span class="date-and-time"><a href="build-info.html"><i class="bi bi-info-circle"></i></a> Report generated 02-10-2025 11:12</span>
+    <br style="clear:left"/>
+</div>
+
+    <div class="clr"></div>
+
+
+    <div id="contentbody">
+        <div class="titlebar">
+            <div class="story-title">
+                <table class="outcome-header">
+                    <tr>
+                        <td>
+                            <div>
+                                <h3 class="discreet-story-header">
+                                    <i class="fs-2 bi bi-chat-left-quote large-icon"></i>
+                                    <span class="story-header-title">: Me Encunetro En La Pagina De La Comer </span>
+                                    <span class="badge tag-badge" style="">Feature</span>
+                                </h3>
+
+                                <div class="discreet-requirement-narrative-title">
+                                
+                                </div>
+                            </div>
+
+                        </td>
+                        <td valign="top" align="right">
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="6fe0671aeea9e76b6998ee682216d11c7748a4152740df0586f3c256ecb3f5da.html">Chrome
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="f55cf301e8f51d63aebeb8bc8dbe880df940586e2a502c7a3e24c2b639523f8f.html">Windows
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="59736924e81ea98f655ac8eba7cd96079d8d80131e0c4360daf32a724d0b38a0.html">Chrome, Windows
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="375c852a785bf1366c40a12a8df31d40e8658962865a704f40ae7bd02ede1959.html">La Comer
+                                </a>
+                                </span>
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="story-title">
+                <table class="outcome-header">
+                    <tr>
+                        <td colspan="2" class="test-title-bar">
+                            <span class="outcome-icon"><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon fa-2x' title='SUCCESS'></i></a></span>
+                            <span class="test-case-title">
+                                <span class="success-color">Quiero ingresar a la web
+                                    <span class="related-issue-title"></span>
+                                </span>
+                            </span>
+
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="clr"></div>
+
+    <div class="story-title">
+        <h3>Scenario:</h3>
+        <div class="scenario">Given Ingreso a la web '&lt;url&gt;'<br>When Me este registrando<br><table class='embedded'><thead><th>correo</th><th>clave</th><th>departamento</th><th>clase</th><th>articulo</th></thead><tbody><tr><td>&lt;correo&gt;</td><td>&lt;clave&gt;</td><td>&lt;departamento&gt;</td><td>&lt;clase&gt;</td><td>&lt;articulo&gt;</td></tr></tbody></table><br>Then Quiero validar que este dentro</div>
+    </div>
+
+    <div id="beforetable"></div>
+    <div id="contenttilttle">
+        <div class="slider-wrapper theme-default">
+            <div id="slider">
+                <img src="447c6378b18015861838c80d3f1babf1cd95e499b73a533d299319ac87684244.png" title=" 1: Quiero ingresar a la web ({url=https://www.lacomer.com.mx/lacomer/#!/home?succId=287&amp;succFmt=100, correo=juanespuertago@gmail.com, clave=12345ABCD, departamento=Farmacia, clase=Dolor, articulo=Paracetamol})" width="1920"/>
+                <img src="447c6378b18015861838c80d3f1babf1cd95e499b73a533d299319ac87684244.png" title=" Given Ingreso a la web 'https://www.lacomer.com.mx/lacomer/#!/home?succId=287&amp;succFmt=100'" width="1920"/>
+                <img src="447c6378b18015861838c80d3f1babf1cd95e499b73a533d299319ac87684244.png" title=" Test opens the browser at https://www.lacomer.com.mx/lacomer/#!/home?succId=287&amp;succFmt=100" width="1920"/>
+                <img src="447c6378b18015861838c80d3f1babf1cd95e499b73a533d299319ac87684244.png" title=" Given Ingreso a la web 'https://www.lacomer.com.mx/lacomer/#!/home?succId=287&amp;succFmt=100' (completed)" width="1920"/>
+                <img src="353416ac12b391160d77b19b16163f737c39e7dc3e03cddea1183cb4c1c1a614.png" title=" When Me este registrando
+| correo | clave | departamento | clase | articulo |
+| juanespuertago@gmail.com | 12345ABCD | Farmacia | Dolor | Paracetamol |" width="1920"/>
+                <img src="e03fee3796006bbd870e66423effe2bc9e518f68eae28b5cac56d4e23152be8f.png" title=" Test carrito task" width="1920"/>
+                <img src="e03fee3796006bbd870e66423effe2bc9e518f68eae28b5cac56d4e23152be8f.png" title=" Test clicks on boton aceptar terminos" width="1920"/>
+                <img src="f7f3f1a31c63ad1b32501b599397dc738cc69482c69f25827af65e5289cf644c.png" title=" Test clicks on boton aceptar terminos" width="1920"/>
+                <img src="1e7f06a3cfe4f84027eb580b85dd1163ee0474613f08361ecf80235ff566f5df.png" title=" Test clicks on boton aceptar terminos (completed)" width="1920"/>
+                <img src="1e7f06a3cfe4f84027eb580b85dd1163ee0474613f08361ecf80235ff566f5df.png" title=" Test clicks on boton departamento" width="1920"/>
+                <img src="fcfdb5803af46e84e179cbfcd05d2d07efee9a58c6c0c54359b0f5c79fe9d90c.png" title=" Test clicks on boton departamento (completed)" width="1920"/>
+                <img src="fcfdb5803af46e84e179cbfcd05d2d07efee9a58c6c0c54359b0f5c79fe9d90c.png" title=" Test clicks on boton clase de producto" width="1920"/>
+                <img src="e882bfecba681bd55c890d18199668a4f2d759119a20f297b6a2ff8459a9c169.png" title=" Test clicks on boton clase de producto" width="1920"/>
+                <img src="4fddda953ece7b17c39784e663eead17f8a1ba26ee4cbdaa737e54387fd73aa6.png" title=" Test clicks on boton clase de producto (completed)" width="1920"/>
+                <img src="4fddda953ece7b17c39784e663eead17f8a1ba26ee4cbdaa737e54387fd73aa6.png" title=" Test clicks on boton articulo" width="1920"/>
+                <img src="15f2b39a36c0644685c6559b5eb2db12939e1ee9b5dbc49bcc18f4c40cbf6faa.png" title=" Test clicks on boton articulo" width="1920"/>
+                <img src="c6612529fa332e03426234966018d35f0bec602f9d8eab321b47d0026a26d117.png" title=" Test clicks on boton articulo (completed)" width="1920"/>
+                <img src="c6612529fa332e03426234966018d35f0bec602f9d8eab321b47d0026a26d117.png" title=" Test clicks on boton valor cantidad" width="1920"/>
+                <img src="9c6f1079a3bc10317eac2b316d8e750f73eea27ab253999951c75208a800c80e.png" title=" Test clicks on boton valor cantidad" width="1920"/>
+                <img src="1d356e9dcde829c17bffe1e625e5e19ed866012aa388e7155fac529b2e4d0bd7.png" title=" Test clicks on boton valor cantidad (completed)" width="1920"/>
+                <img src="1d356e9dcde829c17bffe1e625e5e19ed866012aa388e7155fac529b2e4d0bd7.png" title=" Test clicks on boton solicitar " width="1920"/>
+                <img src="e72530a4bc3cc1f02de3bfa3ed2d81c9a7a18ff2930e6778b7652bf990e30591.png" title=" Test clicks on boton solicitar " width="1920"/>
+                <img src="d18816cf1d613ed2f1f8971db19ed19f6758f3d5feececa5cf186a60142ff2fc.png" title=" Test clicks on boton solicitar  (completed)" width="1920"/>
+                <img src="abc0d46194ef5d17e287946b5528379848b36dfb55e29a12746114783e856318.png" title=" Test clicks on boton ir a carrito" width="1920"/>
+                <img src="fbbe50c68d275e6e3bd2636095e24f5009746df4188a7dcfa0c864fd23c34d5b.png" title=" Test clicks on boton ir a carrito (completed)" width="1920"/>
+                <img src="fbbe50c68d275e6e3bd2636095e24f5009746df4188a7dcfa0c864fd23c34d5b.png" title=" Test clicks on boton recoger tienda" width="1920"/>
+                <img src="e665d9fdae53ee6b6c13193a80dede80d4e29bb4c3bc1510ea2db0987dcf977b.png" title=" Test clicks on boton recoger tienda" width="1920"/>
+                <img src="0e9c7151248db9c2355bca54311ff41c4b8a754a7566abd2ba0841f59ecf18b1.png" title=" Test clicks on boton recoger tienda (completed)" width="1920"/>
+                <img src="0e9c7151248db9c2355bca54311ff41c4b8a754a7566abd2ba0841f59ecf18b1.png" title=" Test carrito task (completed)" width="1920"/>
+                <img src="0e9c7151248db9c2355bca54311ff41c4b8a754a7566abd2ba0841f59ecf18b1.png" title=" Test login task" width="1920"/>
+                <img src="70262dc1de8d3166f16b670091e04848def72553f500d7bd01b149a3053bf51b.png" title=" Test enters 'juanespuertago@gmail.com' into boton correo" width="1920"/>
+                <img src="7e168262afa41cebb921ed1641bd5484f360495bd926c2ed82eeebe11223dc4d.png" title=" Test enters 'juanespuertago@gmail.com' into boton correo" width="1920"/>
+                <img src="7e13c61588266db1b4fe9ab7b9182a9100c6925c643c0124737d3303b49de465.png" title=" Test enters 'juanespuertago@gmail.com' into boton correo (completed)" width="1920"/>
+                <img src="7e13c61588266db1b4fe9ab7b9182a9100c6925c643c0124737d3303b49de465.png" title=" Test enters '12345ABCD' into boton clave" width="1920"/>
+                <img src="cfefeb125347e2a04b653419ef342ab70752983f764caef3d719ae8641b07689.png" title=" Test enters '12345ABCD' into boton clave" width="1920"/>
+                <img src="8553349bb17dddce56a726d85da8bd325f1e6a871fb2285e4df2cbc73b0e8fb8.png" title=" Test enters '12345ABCD' into boton clave (completed)" width="1920"/>
+                <img src="8553349bb17dddce56a726d85da8bd325f1e6a871fb2285e4df2cbc73b0e8fb8.png" title=" Test clicks on boton entrar" width="1920"/>
+                <img src="1b5fe00ccc4595ccbc2ed77a09b3269fb73b2229e169a195ffadab02f03f9af3.png" title=" Test clicks on boton entrar" width="1920"/>
+                <img src="0f290524824c961a28ec982d458002fa4a3cacb808cafd0e9bb1c8da9460fd6e.png" title=" Test clicks on boton entrar (completed)" width="1920"/>
+                <img src="0f290524824c961a28ec982d458002fa4a3cacb808cafd0e9bb1c8da9460fd6e.png" title=" Test login task (completed)" width="1920"/>
+                <img src="0f290524824c961a28ec982d458002fa4a3cacb808cafd0e9bb1c8da9460fd6e.png" title=" Test compra task" width="1920"/>
+                <img src="b2dd4e7428b22c215b955804f2eeb8cacccf8eba5d2f8345d24122fa625c11aa.png" title=" Test clicks on boton aceptar entrega" width="1920"/>
+                <img src="12a8b33b3210618b9230a03e6171f67a830e03d69b3682007e51bbdb7e74f5f5.png" title=" Test clicks on boton aceptar entrega (completed)" width="1920"/>
+                <img src="12a8b33b3210618b9230a03e6171f67a830e03d69b3682007e51bbdb7e74f5f5.png" title=" Test clicks on boton continuar" width="1920"/>
+                <img src="e8bdf3c48e6f3f1384342ecf144ee893976296f958a617bdde17f41d55b0549f.png" title=" Test clicks on boton continuar" width="1920"/>
+                <img src="dd58e28915468527511f49d8a4de4c02cf16ecad12b3811dd67c02a339b63406.png" title=" Test clicks on boton continuar (completed)" width="1920"/>
+                <img src="dd58e28915468527511f49d8a4de4c02cf16ecad12b3811dd67c02a339b63406.png" title=" Test clicks on boton en otro momento validar celular" width="1920"/>
+                <img src="599fbfbe62a3a4c4896f179150470c067e9aaf5d9ab5deb15a3a726e0785efbf.png" title=" Test clicks on boton en otro momento validar celular" width="1920"/>
+                <img src="cf78a584b6278426fd1e3a5bfea5287189998f1563d251b87c62940bb049fc9d.png" title=" Test clicks on boton en otro momento validar celular (completed)" width="1920"/>
+                <img src="cf78a584b6278426fd1e3a5bfea5287189998f1563d251b87c62940bb049fc9d.png" title=" Test clicks on boton fecha de entreg" width="1920"/>
+                <img src="e447a7aab296220a7c005ffb182f14fc602143a7a132f8c5218d1736c93ab1d2.png" title=" Test clicks on boton fecha de entreg (completed)" width="1920"/>
+                <img src="e447a7aab296220a7c005ffb182f14fc602143a7a132f8c5218d1736c93ab1d2.png" title=" Test clicks on boton aceptar fecha de entrega" width="1920"/>
+                <img src="d0fcb297f8a25de874142c6bc1fb4c0f58a93a858029a79bce8cd154673aa079.png" title=" Test clicks on boton aceptar fecha de entrega" width="1920"/>
+                <img src="18126b9fe3be4a334e261a4d66c94d233268e4828d28a1aa8bf75ec8a205f8c7.png" title=" Test clicks on boton aceptar fecha de entrega (completed)" width="1920"/>
+                <img src="18126b9fe3be4a334e261a4d66c94d233268e4828d28a1aa8bf75ec8a205f8c7.png" title=" Test clicks on boton contra entrega" width="1920"/>
+                <img src="ba7ba787bb235e83c00fac95e0bdc4aa0dde1b2194a089f3ca2f3173a1866f60.png" title=" Test clicks on boton contra entrega" width="1920"/>
+                <img src="54814b47c397e3fb749a609b7fd9d4fd1eadab9bf52391a3f60e166f5d9a7ed2.png" title=" Test clicks on boton contra entrega (completed)" width="1920"/>
+                <img src="54814b47c397e3fb749a609b7fd9d4fd1eadab9bf52391a3f60e166f5d9a7ed2.png" title=" Test clicks on boton contra entrega" width="1920"/>
+                <img src="774f1e46c8337494a1c87d5a73dfd89d738ae64940d7636f759a41f49c837490.png" title=" Test clicks on boton contra entrega (completed)" width="1920"/>
+                <img src="774f1e46c8337494a1c87d5a73dfd89d738ae64940d7636f759a41f49c837490.png" title=" Test clicks on boton metodo efectivo" width="1920"/>
+                <img src="56b2ad5be0b3af0a6775175040ea5b37829dd6648de1fefb5f8f33a7444dfb80.png" title=" Test clicks on boton metodo efectivo (completed)" width="1920"/>
+                <img src="56b2ad5be0b3af0a6775175040ea5b37829dd6648de1fefb5f8f33a7444dfb80.png" title=" Test clicks on boton continuar con el pago" width="1920"/>
+                <img src="571be6a9a64066141eeec8f39a2f7ad59f5f568fc6992f33f6dbda1e4cf2fcd2.png" title=" Test clicks on boton continuar con el pago" width="1920"/>
+                <img src="b78d674d73c5b9e1484395ce4a6826f6816937df69a7613cf1982c7cf1f42864.png" title=" Test clicks on boton continuar con el pago (completed)" width="1920"/>
+                <img src="b78d674d73c5b9e1484395ce4a6826f6816937df69a7613cf1982c7cf1f42864.png" title=" Test clicks on boton confirmar pedido" width="1920"/>
+                <img src="030782f0c284c180cb9e5e774af5e29ae8b71e24236cbd7e3e8b54026ae1be56.png" title=" Test clicks on boton confirmar pedido" width="1920"/>
+                <img src="ab7c0d8889cc896bd147ffc74d148c07073e577574c044784b57d15d1f1ba53a.png" title=" Test clicks on boton confirmar pedido (completed)" width="1920"/>
+                <img src="eb97f635a2929374a7d6005430b1e89ab983df688816f00e8481dbfb6f8ad981.png" title=" Test clicks on boton continuar en el home" width="1920"/>
+                <img src="39ddde5d67c9633a4cca01cbdded8915737072457d8bccd9b5680e1ae4b46b77.png" title=" Test clicks on boton continuar en el home (completed)" width="1920"/>
+                <img src="39ddde5d67c9633a4cca01cbdded8915737072457d8bccd9b5680e1ae4b46b77.png" title=" Test clicks on boton mis pedidos" width="1920"/>
+                <img src="76d56f78fdd0cf08212987b382d6c66556c40648e02184d6889a5e1cff8d17a7.png" title=" Test clicks on boton mis pedidos (completed)" width="1920"/>
+                <img src="76d56f78fdd0cf08212987b382d6c66556c40648e02184d6889a5e1cff8d17a7.png" title=" Test clicks on boton ingresar a mi cuenta" width="1920"/>
+                <img src="42556b2049631270a87dc2d7272eccd104d16726a0eb61dc9b1ddce1a7294c9c.png" title=" Test clicks on boton ingresar a mi cuenta (completed)" width="1920"/>
+                <img src="42556b2049631270a87dc2d7272eccd104d16726a0eb61dc9b1ddce1a7294c9c.png" title=" Test clicks on boton mis pedidos" width="1920"/>
+                <img src="2ba840bc06c66385ee5a718ee179984b53f679d30dffa0c7cb7ad5b23d14bd92.png" title=" Test clicks on boton mis pedidos" width="1920"/>
+                <img src="ef370641b4be10362d62f287cef93eff6150922e4fd93ab36b66b6212720aebf.png" title=" Test clicks on boton mis pedidos (completed)" width="1920"/>
+                <img src="ef370641b4be10362d62f287cef93eff6150922e4fd93ab36b66b6212720aebf.png" title=" Test clicks on boton editar pedidos" width="1920"/>
+                <img src="76ac542dd3f9a6c0259759af7b6cf6f47f6e2fa3a5da6caa998b33e41f7e8ee3.png" title=" Test clicks on boton editar pedidos (completed)" width="1920"/>
+                <img src="76ac542dd3f9a6c0259759af7b6cf6f47f6e2fa3a5da6caa998b33e41f7e8ee3.png" title=" Test clicks on boton cancelar pedido" width="1920"/>
+                <img src="127c7e53c1094075840a2b41c76ddd1b9f4ce52fccc1dff73d9589a96c121122.png" title=" Test clicks on boton cancelar pedido" width="1920"/>
+                <img src="249b51077fa18a811b88233f663e84e31790dcbad51b3faab6567e6e4f7e2cf5.png" title=" Test clicks on boton cancelar pedido (completed)" width="1920"/>
+                <img src="249b51077fa18a811b88233f663e84e31790dcbad51b3faab6567e6e4f7e2cf5.png" title=" Test clicks on boton aceptar cancelar mi pedido" width="1920"/>
+                <img src="54b0d48d12fbd3fd8ae64d2d35549a4ddd3cc258f7d538a17e4fe5d1d3e0c607.png" title=" Test clicks on boton aceptar cancelar mi pedido" width="1920"/>
+                <img src="5029f67c98a78aad58e6984c065c23d60d17d762e8176bba1fa80739edf29e05.png" title=" Test clicks on boton aceptar cancelar mi pedido (completed)" width="1920"/>
+                <img src="1b3cde2af580b9476a001b053940323d7677c57e471b6151dcf80fddfc3f62f8.png" title=" Test compra task (completed)" width="1920"/>
+                <img src="1b3cde2af580b9476a001b053940323d7677c57e471b6151dcf80fddfc3f62f8.png" title=" Test loggount task" width="1920"/>
+                <img src="550f824b1e990ce897502dbcdf49566b36ef47c66a25d2489b40a789177fd2e0.png" title=" Test clicks on boton ingresar a mi cuenta" width="1920"/>
+                <img src="a6629028674894be41d4dadbec735b790cbafe1371649bf1f7d3fae6a64cc746.png" title=" Test clicks on boton ingresar a mi cuenta (completed)" width="1920"/>
+                <img src="a6629028674894be41d4dadbec735b790cbafe1371649bf1f7d3fae6a64cc746.png" title=" Test clicks on boton salir" width="1920"/>
+                <img src="8c5e87ddd208f8ba3cb2722bdcbed62d09185b3d75473355a7b1f7a4655098f2.png" title=" Test clicks on boton salir" width="1920"/>
+                <img src="7658403c40131fca2dd644e7ee519ec6576d80bdca97c4a855ab39cbf92742ba.png" title=" Test clicks on boton salir (completed)" width="1920"/>
+                <img src="7658403c40131fca2dd644e7ee519ec6576d80bdca97c4a855ab39cbf92742ba.png" title=" Test clicks on boton aceptar cerrar sesion" width="1920"/>
+                <img src="0ececde160ddf9de1c7f49f87547c084cea7fe685e92fc79f9dc1a5f1a6b6590.png" title=" Test clicks on boton aceptar cerrar sesion" width="1920"/>
+                <img src="253610415106ad3641ceabfd1a33dd5eaffb1b529ef9bbd633d89f7dbed4a23b.png" title=" Test clicks on boton aceptar cerrar sesion (completed)" width="1920"/>
+                <img src="253610415106ad3641ceabfd1a33dd5eaffb1b529ef9bbd633d89f7dbed4a23b.png" title=" Test loggount task (completed)" width="1920"/>
+                <img src="253610415106ad3641ceabfd1a33dd5eaffb1b529ef9bbd633d89f7dbed4a23b.png" title=" When Me este registrando
+| correo | clave | departamento | clase | articulo |
+| juanespuertago@gmail.com | 12345ABCD | Farmacia | Dolor | Paracetamol | (completed)" width="1920"/>
+                <img src="253610415106ad3641ceabfd1a33dd5eaffb1b529ef9bbd633d89f7dbed4a23b.png" title=" Then Quiero validar que este dentro" width="1920"/>
+                <img src="8bb402e4c590a4e16deba4a3a1a070ccd20047bcc9814db2373eed0653b881c9.png" title=" Then el logo est&amp;aacute; presente" width="1920"/>
+                <img src="8bb402e4c590a4e16deba4a3a1a070ccd20047bcc9814db2373eed0653b881c9.png" title=" Then Quiero validar que este dentro (completed)" width="1920"/>
+                <img src="8bb402e4c590a4e16deba4a3a1a070ccd20047bcc9814db2373eed0653b881c9.png" title=" 1: Quiero ingresar a la web ({url=https://www.lacomer.com.mx/lacomer/#!/home?succId=287&amp;succFmt=100, correo=juanespuertago@gmail.com, clave=12345ABCD, departamento=Farmacia, clase=Dolor, articulo=Paracetamol}) (completed): <span class='success-color'>SUCCESS</span>" width="1920"/>
+            </div>
+        </div>
+
+
+    </div>
+</div>
+<div id="beforefooter"></div>
+<div id="bottomfooter">
+    <span class="version">Serenity BDD version 3.7.1</span>
+</div>
+</body>
+</html>

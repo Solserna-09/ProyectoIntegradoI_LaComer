@@ -1,0 +1,413 @@
+<html lang='en'><head><link href='prism/prism.css' rel='stylesheet' /></head><body><script src='prism/prism.js'></script><body><div><pre><code class='language-html'>&lt;html ng-app="comerApp" ng-controller="initController" lang="es-MX" class="objectfit object-fit ng-scope"&gt;<br/>
+ &lt;head&gt;<br/>
+  &lt;style type="text/css"&gt;[uib-typeahead-popup].dropdown-menu{display:block;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.uib-time input{width:50px;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;[uib-tooltip-popup].tooltip.top-left &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.top-right &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.bottom-left &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.bottom-right &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.left-top &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.left-bottom &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.right-top &gt; .tooltip-arrow,[uib-tooltip-popup].tooltip.right-bottom &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.top-left &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.top-right &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.bottom-left &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.bottom-right &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.left-top &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.left-bottom &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.right-top &gt; .tooltip-arrow,[uib-tooltip-html-popup].tooltip.right-bottom &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.top-left &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.top-right &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.bottom-left &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.bottom-right &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.left-top &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.left-bottom &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.right-top &gt; .tooltip-arrow,[uib-tooltip-template-popup].tooltip.right-bottom &gt; .tooltip-arrow,[uib-popover-popup].popover.top-left &gt; .arrow,[uib-popover-popup].popover.top-right &gt; .arrow,[uib-popover-popup].popover.bottom-left &gt; .arrow,[uib-popover-popup].popover.bottom-right &gt; .arrow,[uib-popover-popup].popover.left-top &gt; .arrow,[uib-popover-popup].popover.left-bottom &gt; .arrow,[uib-popover-popup].popover.right-top &gt; .arrow,[uib-popover-popup].popover.right-bottom &gt; .arrow,[uib-popover-html-popup].popover.top-left &gt; .arrow,[uib-popover-html-popup].popover.top-right &gt; .arrow,[uib-popover-html-popup].popover.bottom-left &gt; .arrow,[uib-popover-html-popup].popover.bottom-right &gt; .arrow,[uib-popover-html-popup].popover.left-top &gt; .arrow,[uib-popover-html-popup].popover.left-bottom &gt; .arrow,[uib-popover-html-popup].popover.right-top &gt; .arrow,[uib-popover-html-popup].popover.right-bottom &gt; .arrow,[uib-popover-template-popup].popover.top-left &gt; .arrow,[uib-popover-template-popup].popover.top-right &gt; .arrow,[uib-popover-template-popup].popover.bottom-left &gt; .arrow,[uib-popover-template-popup].popover.bottom-right &gt; .arrow,[uib-popover-template-popup].popover.left-top &gt; .arrow,[uib-popover-template-popup].popover.left-bottom &gt; .arrow,[uib-popover-template-popup].popover.right-top &gt; .arrow,[uib-popover-template-popup].popover.right-bottom &gt; .arrow{top:auto;bottom:auto;left:auto;right:auto;margin:0;}[uib-popover-popup].popover,[uib-popover-html-popup].popover,[uib-popover-template-popup].popover{display:block !important;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.uib-datepicker-popup.dropdown-menu{display:block;float:none;margin:0;}.uib-button-bar{padding:10px 9px 2px;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.uib-position-measure{display:block !important;visibility:hidden !important;position:absolute !important;top:-9999px !important;left:-9999px !important;}.uib-position-scrollbar-measure{position:absolute !important;top:-9999px !important;width:50px !important;height:50px !important;overflow:scroll !important;}.uib-position-body-scrollbar-measure{overflow:scroll !important;}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.uib-datepicker .uib-title{width:100%;}.uib-day button,.uib-month button,.uib-year button{min-width:100%;}.uib-left,.uib-right{width:100%}&lt;/style&gt;<br/>
+  &lt;style type="text/css"&gt;.ng-animate.item:not(.left):not(.right){-webkit-transition:0s ease-in-out left;transition:0s ease-in-out left}&lt;/style&gt;<br/>
+  &lt;style&gt;@charset "UTF-8";[ng\:cloak],[ng-cloak],[data-ng-cloak],[x-ng-cloak],.ng-cloak,.x-ng-cloak,.ng-hide:not(.ng-hide-animate){display:none !important;}ng\:form{display:block;}.ng-animate-shim{visibility:hidden;}.ng-anchor{position:absolute;}&lt;/style&gt;<br/>
+  &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8"&gt;<br/>
+  &lt;meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"&gt;<br/>
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0"&gt;<br/>
+  &lt;meta name="title" content="La Comer | Inicio"&gt;<br/>
+  &lt;meta name="keywords" content="La Comer, Comercial Mexicana, ComercialMexicana, Tienda, Departamentos, Abarrotes, Alimentos, Variedad,  Calidad, Promociones, Productos, Frutas y verduras, Carnes, Electrónica, Electrodomésticos, Precio, Supermercado, Super, Ofertas, Compra en línea, Haz tu pedido, Entrega a domicilio, Servicio a domicilio, Ecommerce, La Comer en tu casa, Tarjeta de puntos, Consumibles, Martes de Carne, Miércoles de Plaza, Dónde comprar, Pago de servicios, Tarjeta, Puntos PayBack"&gt;<br/>
+  &lt;meta name="description" content="Entra a La Comer y encuentra la mejor variedad de productos y alimentos para toda tu familia; compra en línea y recibe en la puerta de tu casa. ¡Ingresa!"&gt;<br/>
+  &lt;meta name="facebook-domain-verification" content="nls888j0fda3ka2lu7jndnvspay0hv"&gt;<br/>
+  &lt;title update-title=""&gt;La Comer | Tienda en Línea&lt;/title&gt;<br/>
+  &lt;script async src="https://scripts.clarity.ms/0.8.30/clarity.js"&gt;&lt;/script&gt;<br/>
+  &lt;script async src="https://www.clarity.ms/tag/uet/97132551"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://www.googletagmanager.com/gtag/destination?id=AW-868712951&amp;cx=c&amp;gtm=4e59u1"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://analytics.tiktok.com/i18n/pixel/static/identify_4e6f0095.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://analytics.tiktok.com/i18n/pixel/static/main.MTE0NjY3MDc0MQ.js" data-id="CHRLGKJC77U4209V0NBG"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://www.google-analytics.com/plugins/ua/linkid.js"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://connect.facebook.net/signals/config/1220536175029968?v=2.9.233&amp;r=stable&amp;domain=www.lacomer.com.mx&amp;hme=dcbbef44c997927c5af260dbc0059090127dce285cd316734e66d01ffe06084e&amp;ex_m=88%2C150%2C130%2C19%2C123%2C62%2C42%2C124%2C69%2C61%2C137%2C77%2C13%2C87%2C27%2C118%2C109%2C67%2C70%2C117%2C134%2C96%2C139%2C7%2C3%2C4%2C6%2C5%2C2%2C78%2C86%2C140%2C214%2C162%2C56%2C219%2C216%2C217%2C49%2C177%2C26%2C66%2C223%2C222%2C165%2C29%2C55%2C8%2C58%2C82%2C83%2C84%2C89%2C113%2C28%2C25%2C116%2C112%2C111%2C131%2C68%2C133%2C132%2C44%2C114%2C54%2C106%2C12%2C136%2C39%2C205%2C207%2C172%2C22%2C23%2C24%2C16%2C17%2C38%2C34%2C36%2C35%2C73%2C79%2C81%2C94%2C122%2C125%2C40%2C95%2C20%2C18%2C100%2C63%2C32%2C127%2C126%2C128%2C119%2C21%2C31%2C53%2C93%2C135%2C64%2C15%2C30%2C187%2C158%2C265%2C203%2C148%2C190%2C183%2C91%2C115%2C72%2C104%2C48%2C41%2C102%2C103%2C108%2C52%2C14%2C110%2C101%2C59%2C43%2C97%2C47%2C50%2C46%2C85%2C138%2C0%2C107%2C11%2C105%2C9%2C1%2C51%2C80%2C57%2C129%2C60%2C99%2C76%2C75%2C45%2C120%2C74%2C71%2C65%2C98%2C90%2C37%2C121%2C33%2C92%2C10%2C141" async&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://connect.facebook.net/en_US/fbevents.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CHRLGKJC77U4209V0NBG&amp;lib=ttq"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://bat.bing.com/bat.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://www.google-analytics.com/analytics.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://www.googletagmanager.com/gtag/js?id=G-RG59JY5GCG&amp;cx=c&amp;gtm=4e59u1"&gt;&lt;/script&gt;<br/>
+  &lt;script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P3CTRQPF"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P3CTRQPF');&lt;/script&gt;<br/>
+  &lt;script async src="https://www.googletagmanager.com/gtm.js?id=GTM-572PZSB"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-572PZSB');&lt;/script&gt;<br/>
+  &lt;script id="emarsys_webpersonalization_es6" src="//static.scarabresearch.com/wpjs/wpes6.js?ts=2909" charset="utf-8"&gt;&lt;/script&gt;<br/>
+  &lt;script id="emarsys_webpersonalization_loader" src="//static.scarabresearch.com/wpjs/wploader.js?ts=2909" charset="utf-8"&gt;&lt;/script&gt;<br/>
+  &lt;script id="medallia" src="//resources.digital-cloud-west.medallia.com/wdcwest/304328/onsite/embed.js"&gt;&lt;/script&gt;<br/>
+  &lt;script id="scarab-js-api" src="//cdn.scarabresearch.com/js/1957610D81E0E8C9/scarab-v2.js"&gt;&lt;/script&gt;<br/>
+  &lt;script async src="https://chimpstatic.com/mcjs-connected/js/users/f651e7d8ade034290157c6a36/509ac4f3a004e90fd17e44a40.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="/ruxitagentjs_ICA7NVfghqrux_10321250808084810.js" data-dtconfig="rid=RID_-78704260|rpid=-219136030|domain=lacomer.com.mx|reportUrl=/rb_bf71337grv|app=633c65e645b36db7|cuc=9pkexgz0|owasp=1|mel=100000|featureHash=ICA7NVfghqrux|md=mdcc1=a#helolbl,mdcc2=a#idTituloSuc|lastModification=1757532797634|tp=500,50,0|srvr=order-list%3FsuccId%3D363%26succFmt%3D200|rdnt=1|uxrgce=1|srbbv=2|agentUri=/ruxitagentjs_ICA7NVfghqrux_10321250808084810.js"&gt;&lt;/script&gt;<br/>
+  &lt;script&gt;<br/>
+		(function(window) {<br/>
+			if (window.location.href.indexOf("detarticuloFolleto") &lt;= 0) {<br/>
+				if (window.self !== window.top) {<br/>
+					if (window.location !== window.top.location) {<br/>
+						console.log("window.location: " + window.location);<br/>
+						console.log("window.top.location: " + window.top.location);<br/>
+						window.top.location = window.location;<br/>
+					}<br/>
+					window.top.location.reload();<br/>
+				}<br/>
+			}<br/>
+		})(this);<br/>
+	&lt;/script&gt;<br/>
+  &lt;script src="https://cdn.jsdelivr.net/npm/jquery@1.12.4/dist/jquery.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.2/angular.min.js" integrity="sha384-c+qsMuWimzoMxDpSd67QtX89Nctaxh/CBMTgEnKrTahfMz1HgjjwqrzEGYXMZxYi" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-animate/1.8.2/angular-animate.min.js" integrity="sha384-l+L0nljMeJQ9XO6ThowmWPwXN3HPipPtsoKOiAECuIJwMOUSY0iAbK7aJsshDIO4" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-route/1.8.2/angular-route.min.js" integrity="sha384-j2oiiLizQ/ChY//Tz5sYeVgmUHH83EXt+d4OthErhOebF3bWOfruofY7aNuGCFWj" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script id="mcjs"&gt;!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,'script','https://chimpstatic.com/mcjs-connected/js/users/f651e7d8ade034290157c6a36/509ac4f3a004e90fd17e44a40.js');&lt;/script&gt;<br/>
+  &lt;style&gt;[data-wps-guard] {<br/>
+  top: 0;<br/>
+  right: 0;<br/>
+  bottom: 0;<br/>
+  left: 0;<br/>
+  overflow: hidden; }<br/>
+<br/>
+[data-wps-guard="hidden"] {<br/>
+  display: none; }<br/>
+<br/>
+[data-wps-href], [data-wps-popup-close-intent] {<br/>
+  cursor: pointer; }<br/>
+@charset "UTF-8";<br/>
+[data-wps-popup] {<br/>
+  display: flex;<br/>
+  position: fixed;<br/>
+  left: 0;<br/>
+  top: 0;<br/>
+  bottom: 0;<br/>
+  right: 0;<br/>
+  justify-content: center;<br/>
+  align-items: center;<br/>
+  background: rgba(128, 128, 128, 0.5);<br/>
+  flex-direction: column;<br/>
+  box-sizing: content-box;<br/>
+  z-index: 2147483647 !important; }<br/>
+<br/>
+[data-wps-popup].hide-popup,<br/>
+[data-wps-popup="hidden"] {<br/>
+  display: none; }<br/>
+<br/>
+[data-wps-popup-content] {<br/>
+  max-width: 80%;<br/>
+  max-height: 90%;<br/>
+  background: transparent;<br/>
+  display: flex;<br/>
+  flex-direction: column;<br/>
+  box-sizing: content-box; }<br/>
+<br/>
+[data-wps-popup-content-body] {<br/>
+  background: transparent;<br/>
+  /* padding: 1em; */<br/>
+  border: none;<br/>
+  max-height: 100%;<br/>
+  overflow: auto;<br/>
+  box-sizing: content-box; }<br/>
+  [data-wps-popup-content-body].bordered {<br/>
+    background: white;<br/>
+    border: 1em solid white; }<br/>
+<br/>
+[data-wps-popup-close] {<br/>
+  background: white;<br/>
+  align-self: flex-end;<br/>
+  position: relative;<br/>
+  left: 0;<br/>
+  cursor: pointer;<br/>
+  font-size: 25px;<br/>
+  box-sizing: content-box; }<br/>
+<br/>
+[data-wps-popup-close]:before {<br/>
+  width: 1em;<br/>
+  height: 1em;<br/>
+  content: '×';<br/>
+  text-align: center;<br/>
+  line-height: 1em;<br/>
+  padding: 0.2em;<br/>
+  display: block;<br/>
+  box-sizing: content-box;<br/>
+  color: #000000; }<br/>
+<br/>
+.wps-e-form {<br/>
+  max-width: 650px; }<br/>
+<br/>
+.wps-e-form img[src*='trans.gif'] {<br/>
+  height: 5px; }<br/>
+<br/>
+.wps-e-form table &gt; thead &gt; tr &gt; th,<br/>
+.wps-e-form table &gt; tbody &gt; tr &gt; th,<br/>
+.wps-e-form table &gt; tfoot &gt; tr &gt; th,<br/>
+.wps-e-form table &gt; thead &gt; tr &gt; td,<br/>
+.wps-e-form table &gt; tbody &gt; tr &gt; td,<br/>
+.wps-e-form table &gt; tfoot &gt; tr &gt; td {<br/>
+  padding: 0; }<br/>
+<br/>
+.wps-ribbon-hidden {<br/>
+  position: absolute;<br/>
+  left: 10000px; }<br/>
+@charset "UTF-8";<br/>
+[data-wps-ribbon] {<br/>
+  display: block;<br/>
+  width: 100%;<br/>
+  min-height: 35px;<br/>
+  height: auto;<br/>
+  box-sizing: content-box;<br/>
+  z-index: 2147483640 !important;<br/>
+  background-color: white; }<br/>
+<br/>
+[data-wps-ribbon="hidden"] {<br/>
+  display: none; }<br/>
+<br/>
+[data-wps-ribbon-placement="TOP"] {<br/>
+  top: 0; }<br/>
+<br/>
+[data-wps-ribbon-placement="BOTTOM"] {<br/>
+  bottom: 0; }<br/>
+<br/>
+[data-wps-ribbon-floating="true"] {<br/>
+  position: relative;<br/>
+  z-index: 0; }<br/>
+<br/>
+[data-wps-ribbon-floating="false"] {<br/>
+  position: fixed;<br/>
+  left: 0;<br/>
+  right: 0; }<br/>
+<br/>
+[data-wps-ribbon-content-body] {<br/>
+  width: 100%;<br/>
+  height: auto;<br/>
+  display: block;<br/>
+  position: relative; }<br/>
+  [data-wps-ribbon-content-body] iframe {<br/>
+    width: 100%; }<br/>
+<br/>
+[data-wps-ribbon-close] {<br/>
+  cursor: pointer;<br/>
+  font-size: 25px;<br/>
+  box-sizing: content-box;<br/>
+  position: absolute;<br/>
+  right: 7px;<br/>
+  top: 0;<br/>
+  color: white; }<br/>
+<br/>
+[data-wps-ribbon-close]:before {<br/>
+  width: 1em;<br/>
+  height: 1em;<br/>
+  content: '×';<br/>
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);<br/>
+  text-align: center;<br/>
+  line-height: 1em;<br/>
+  padding: 0.2em;<br/>
+  display: block;<br/>
+  box-sizing: content-box;<br/>
+  font-family: Arial, sans-serif;<br/>
+  font-size: 28px; }<br/>
+&lt;/style&gt;<br/>
+  &lt;script src="https://bat.bing.com/p/action/97132551.js" type="text/javascript" async data-ueto="ueto_cc38cd09a7"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://www.artfut.com/static/tracking.min.js?campaign_code=a3f98c12b7" defer onerror="ADMITAD.onError.call(this, &quot;3&quot;)"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://www.artfut.com/static/crossdevice.min.js?campaign_code=a3f98c12b7" defer onerror="ADMITAD.onError.call(this, &quot;4&quot;)"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/61/14/intl/es_ALL/common.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/61/14/intl/es_ALL/util.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/868712951/?random=1759417691579&amp;cv=11&amp;fst=1759417691579&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be59u1v889987552z876670680za200zb76670680zd76670680xea&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527906~104528500~104684208~104684211~104948813~105322303~115480710~115616985&amp;u_w=1536&amp;u_h=960&amp;url=https%3A%2F%2Fwww.lacomer.com.mx%2Flacomer%2F&amp;label=ykAgCI6voK0BEPeDnp4D&amp;frm=0&amp;tiba=La%20Comer%20%7C%20Tienda%20en%20L%C3%ADnea&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=635518500.1759417690&amp;uaa=x86&amp;uab=64&amp;uafvl=Not%253BA%253DBrand%3B99.0.0.0%7CGoogle%2520Chrome%3B139.0.7258.128%7CChromium%3B139.0.7258.128&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=19.0.0&amp;uaw=0&amp;_tu=CA&amp;rfmt=3&amp;fmt=4"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://unpkg.com/@topsort/analytics.js@2.4.0/dist/ts.js"&gt;&lt;/script&gt;<br/>
+  &lt;style type="text/css" id="kampyleStyle"&gt;.noOutline{outline: none !important;}.wcagOutline:focus{outline: 1px dashed #595959 !important;outline-offset: 2px !important;transition: none !important;}&lt;/style&gt;<br/>
+ &lt;/head&gt;<br/>
+ &lt;body ng-show="isPageFullLoaded" update-suc="" class="pace-running ng-hide"&gt;<br/>
+  &lt;div class="pace pace-active"&gt;<br/>
+   &lt;div class="pace-progress" data-progress-text="90%" data-progress="90" style="width: 90.5609%;"&gt;<br/>
+    &lt;div class="pace-progress-inner"&gt;&lt;/div&gt;<br/>
+   &lt;/div&gt;<br/>
+   &lt;div class="pace-activity"&gt;&lt;/div&gt;<br/>
+  &lt;/div&gt;&lt;!-- ngIf: configReady --&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+<br/>
+			// Removed IE support in this demo for the sake of simplicity<br/>
+<br/>
+			(function() {<br/>
+<br/>
+				if (!sessionStorage.length) {<br/>
+					// Ask other tabs for session storage<br/>
+					localStorage.setItem('getSessionStorage', Date.now());<br/>
+				}<br/>
+<br/>
+				window.addEventListener('storage', function(event) {<br/>
+<br/>
+					//console.log('storage event', event);<br/>
+<br/>
+					if (event.key == 'getSessionStorage') {<br/>
+						// Some tab asked for the sessionStorage -&gt; send it<br/>
+<br/>
+						localStorage.setItem('sessionStorage', JSON.stringify(sessionStorage));<br/>
+						localStorage.removeItem('sessionStorage');<br/>
+<br/>
+					} else if (event.key == 'sessionStorage' && !sessionStorage.length) {<br/>
+						// sessionStorage is empty -&gt; fill it<br/>
+<br/>
+						var data = JSON.parse(event.newValue);<br/>
+<br/>
+						for (key in data) {<br/>
+							sessionStorage.setItem(key, data[key]);<br/>
+						}<br/>
+					}<br/>
+				});<br/>
+<br/>
+				window.onbeforeunload = function() {<br/>
+					//sessionStorage.clear();<br/>
+				};<br/>
+<br/>
+			})();<br/>
+		&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+			var ScarabQueue = ScarabQueue || [];<br/>
+			(function(id) {<br/>
+				if (document.getElementById(id)) return;<br/>
+				var js = document.createElement('script'); js.id = id;<br/>
+				js.src = '//cdn.scarabresearch.com/js/1957610D81E0E8C9/scarab-v2.js';<br/>
+				var fs = document.getElementsByTagName('script')[0];<br/>
+				fs.parentNode.insertBefore(js, fs);<br/>
+			})('scarab-js-api');<br/>
+		&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+		(function(id) {<br/>
+			if (document.getElementById(id)) return;<br/>
+			var js = document.createElement('script'); js.id = id;<br/>
+			js.src = '//resources.digital-cloud-west.medallia.com/wdcwest/304328/onsite/embed.js';<br/>
+			var fs = document.getElementsByTagName('script')[0];<br/>
+			fs.parentNode.insertBefore(js, fs);<br/>
+		})('medallia');<br/>
+	&lt;/script&gt;&lt;!-- inject:EVO  --&gt;<br/>
+  &lt;script&gt;<br/>
+		document.write ('&lt;script src="https://cashierui-api.evomexico.mx/js/api.js?ts=' + Date.now () + '"\&gt;&lt;\/script&gt;');<br/>
+	&lt;/script&gt;<br/>
+  &lt;script src="https://cashierui-api.evomexico.mx/js/api.js?ts=1759417685163"&gt;&lt;/script&gt;<br/>
+  &lt;style&gt;<br/>
+		#ipgCashierDiv{<br/>
+			max-width: 600px;<br/>
+			min-width: 340px;<br/>
+			height: 400px;<br/>
+			border: 1px solid gray;<br/>
+			margin: 10px;<br/>
+		}<br/>
+	&lt;/style&gt;&lt;!-- endinject:EVO --&gt; &lt;!-- inject: AMEX Api --&gt;<br/>
+  &lt;script src="https://gateway-na.americanexpress.com/static/checkout/checkout.min.js" data-error="errorCallback" data-cancel="cancelCallback"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+			function errorCallback(error) {<br/>
+				  console.log(JSON.stringify(error));<br/>
+			}<br/>
+			function cancelCallback() {<br/>
+				  console.log('Payment cancelled');<br/>
+			}<br/>
+		&lt;/script&gt;&lt;!-- endinject: AMEX Api --&gt; &lt;!-- inject: Open Pay Api --&gt;<br/>
+  &lt;script type="text/javascript" src="https://openpay.s3.amazonaws.com/openpay.v1.min.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="https://openpay.s3.amazonaws.com/openpay-data.v1.min.js"&gt;&lt;/script&gt;&lt;!-- endinject: Open Pay Api --&gt; &lt;!-- inject: Token TopSort--&gt;<br/>
+  &lt;script&gt;<br/>
+                window.TS = {<br/>
+                    token: "TSE_5Ni8bSbUZO9szqYPpw5zCFLiX2xeo41OkJiy"                			};<br/>
+            &lt;/script&gt;&lt;!-- endinject: Token TopSort--&gt; &lt;!-- Google Tag Manager (noscript) --&gt;<br/>
+  &lt;noscript&gt;<br/>
+   &lt;iframe src="https://www.googletagmanager.com/ns.html?id=GTM-572PZSB" height="0" width="0" style="display:none;visibility:hidden"&gt;&lt;/iframe&gt;<br/>
+  &lt;/noscript&gt;<br/>
+  &lt;noscript&gt;<br/>
+   &lt;iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P3CTRQPF" height="0" width="0" style="display:none;visibility:hidden"&gt;&lt;/iframe&gt;<br/>
+  &lt;/noscript&gt;&lt;!-- End Google Tag Manager (noscript) --&gt;<br/>
+  &lt;section id="sectionPrin"&gt;&lt;!-- Fixed navbar start --&gt; &lt;!-- header start --&gt; &lt;!-- ngIf: configReady --&gt; &lt;!-- header end --&gt; &lt;!-- banner start --&gt; &lt;!-- ngIf: configReady --&gt; &lt;!-- banner end --&gt; &lt;!-- ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt;&lt;!-- ngIf: configReady --&gt;&lt;!-- end ngRepeat: seccion in secciones --&gt; &lt;!-- center start --&gt; &lt;!-- ngIf: configReady --&gt; &lt;!-- center end --&gt;<br/>
+   &lt;div class="our_selection" style="margin:0"&gt;&lt;!-- ngIf: clieId &gt; 0 --&gt; &lt;!-- informacion start --&gt; &lt;!-- uiView: informationState --&gt;<br/>
+    &lt;div ui-view="informationState" class="ng-scope"&gt;<br/>
+     &lt;section id="information_section" class="ng-scope"&gt;&lt;!-- grid 2 y 3 --&gt;<br/>
+      &lt;div class="container ng-scope" id="mas_info"&gt;<br/>
+       &lt;div class="row text-center"&gt;<br/>
+        &lt;h2 class="home-informacion"&gt;Conoce lo que tenemos para ti&lt;/h2&gt;<br/>
+       &lt;/div&gt;&lt;!-- Conoce lo que tenemos para ti dinamico --&gt;<br/>
+       &lt;div class="row"&gt;&lt;!-- ngRepeat: dto in dtos --&gt;&lt;!-- ngIf: dtos!=null --&gt;<br/>
+        &lt;div class="col-xs-12 col-sm-12 col-md-12 sitios mb-30 p-10 ng-scope" ng-if="dtos!=null" ng-repeat="dto in dtos" style=""&gt;&lt;!-- Si tiene url y es interna --&gt; &lt;!-- ngIf: dto.url != null && dto.url != '' && dto.esInterna --&gt; &lt;!-- Si tiene url y es externa --&gt; &lt;!-- ngIf: dto.url != null && dto.url != '' && !dto.esInterna --&gt;&lt;a ng-if="dto.url != null &amp;&amp; dto.url != '' &amp;&amp; !dto.esInterna" href="https://vasalsuperoalacomer.com/comer/" target="_blank" rel="noopener noreferrer" class="ng-scope"&gt;<br/>
+          &lt;div class="depto_itemlist"&gt;&lt;!-- ngIf: windowWidth &gt;= 768 --&gt;<br/>
+           &lt;div ng-if="windowWidth &gt;= 768" class="ng-scope"&gt;&lt;img class="img-responsive" bn-lazy-src="https://www.lacomer.com.mx/resourceLacomer/web/conocenos/01-LC-Secundarios-Desktop_CR.jpg" alt="-informacion-LA COMER CONOCE"&gt;<br/>
+           &lt;/div&gt;&lt;!-- end ngIf: windowWidth &gt;= 768 --&gt; &lt;!-- Movil --&gt; &lt;!-- ngIf: windowWidth &lt; 768 --&gt; &lt;!--/Hover--&gt; &lt;!-- ngIf: dto.mostrarTituloDesc --&gt; &lt;!-- ngIf: dto.esHover --&gt;<br/>
+           &lt;div class="soverlay ng-scope" ng-if="dto.esHover"&gt;&lt;!--img-Desktop--&gt; &lt;!-- ngIf: windowWidth &gt;= 768 --&gt;<br/>
+            &lt;div ng-if="windowWidth &gt;= 768" class="ng-scope"&gt;&lt;img class="img-responsive" bn-lazy-src="https://www.lacomer.com.mx/resourceLacomer/web/conocenos/01-FK-Secundarios-Desktop-2_CR.jpg" alt="-informacion-LA COMER CONOCE"&gt;<br/>
+            &lt;/div&gt;&lt;!-- end ngIf: windowWidth &gt;= 768 --&gt; &lt;!--img-Mobile--&gt; &lt;!-- ngIf: windowWidth &lt; 768 --&gt;<br/>
+           &lt;/div&gt;&lt;!-- end ngIf: dto.esHover --&gt;<br/>
+          &lt;/div&gt;&lt;/a&gt;&lt;!-- end ngIf: dto.url != null && dto.url != '' && !dto.esInterna --&gt; &lt;!-- Si no tiene url --&gt; &lt;!-- ngIf: dto.url==null --&gt;<br/>
+        &lt;/div&gt;&lt;!-- end ngIf: dtos!=null --&gt;&lt;!-- end ngRepeat: dto in dtos --&gt;<br/>
+       &lt;/div&gt;<br/>
+      &lt;/div&gt;<br/>
+     &lt;/section&gt;<br/>
+    &lt;/div&gt;&lt;!-- informacion end --&gt;<br/>
+    &lt;div class="container main-container"&gt;&lt;!-- ngIf: clieId &gt; 0 && articulosSug != '' --&gt; &lt;!-- ngIf: clieId &lt;= 0 || articulosSug == '' --&gt;&lt;ng-template ng-if="clieId &lt;= 0 || articulosSug == ''" class="ng-scope" style=""&gt;<br/>
+      &lt;div id="container-v1" class="morePost row featuredPostContainer style2 globalPaddingTop "&gt;<br/>
+      &lt;/div&gt;<br/>
+     &lt;/ng-template&gt;&lt;!-- end ngIf: clieId &lt;= 0 || articulosSug == '' --&gt;<br/>
+     &lt;hr class="no-margin-top"&gt;<br/>
+     &lt;div class="width100 section-block "&gt;<br/>
+      &lt;div class="width100 section-block"&gt;<br/>
+      &lt;/div&gt;<br/>
+     &lt;/div&gt;<br/>
+    &lt;/div&gt;<br/>
+   &lt;/div&gt;&lt;!-- footer start --&gt; &lt;!-- ngIf: configReady --&gt; &lt;!-- footer end --&gt; &lt;!-- ngIf: clieId &lt;= 0 && isGeolocalizacion --&gt;&lt;ng-template ng-if="clieId &lt;= 0 &amp;&amp; isGeolocalizacion" class="ng-scope" style=""&gt;&lt;!-- uiView: geolocationState --&gt;<br/>
+    &lt;div ui-view="geolocationState" class="ng-scope"&gt;<br/>
+     &lt;!-- Se inicia controlador para geolocalización --&gt;<br/>
+     &lt;section ng-init="iniciaGeolocaliza()" class="ng-scope"&gt;<br/>
+     &lt;/section&gt;<br/>
+    &lt;/div&gt;<br/>
+   &lt;/ng-template&gt;&lt;!-- end ngIf: clieId &lt;= 0 && isGeolocalizacion --&gt; &lt;!-- ngIf: isCortinilla --&gt;<br/>
+  &lt;/section&gt;&lt;!--script src="https://unpkg.com/angularjs-jwt"<br/>
+    integrity="sha256-s3NNi/7BnuyWZk5kEE+vdiclyMomjpfJGsGprR5UwOM=" crossorigin="anonymous"&gt;&lt;/script--&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-mask/1.8.7/mask.min.js"&gt;&lt;/script&gt;<br/>
+  &lt;script src="assets/libs/angularjs-jwt-0.0.6/lib/index.js" type="text/javascript"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-router/1.0.29/angular-ui-router.min.js" integrity="sha384-D6m0ZotgOv7EMgZdDmHN5vGrrwZ/MrpPEJg/nvNdzsiuiz6NxSQ0ji/9xWfmClXV" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdn.jsdelivr.net/angular.youtube-embed/1.7.10/ng-youtube-embed.min.js" integrity="sha256-gufLE+atSSM+dvzNTolY2Wm+iK/6JPZWXkaekwpilRY=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/URI.js/1.13.2/URI.min.js" integrity="sha256-ykIoiM0wWa92RH/OQxJ56on2f6tRzRIv+fvBXrlLnnY=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment-with-locales.min.js" integrity="sha256-/ioiJhI6NkoUDkSyBru7JZUGXGQhdml6amBC3ApTf5A=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.6/js/bootstrap.min.js" integrity="sha256-KXn5puMvxCw+dAYznun+drMdG1IFl3agK0p/pqT9KAo=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-modal/2.2.5/js/bootstrap-modalmanager.min.js" integrity="sha256-9Z0ChIseThCRUb8FcZCnzvgrkxOwj1zaO3flUwgSQG0=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/js/bootstrap-datetimepicker.min.js" integrity="sha256-5YmaxAwMjIpMrVlK84Y/+NjCpKnFYa8bWWBbUHSBGfU=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.smartmenus/1.1.0/jquery.smartmenus.min.js" integrity="sha256-L+Zo9Q4bGfdY06BqwMYLDoacazH6GrQxkLavPdT0a44=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.smartmenus/1.1.0/addons/bootstrap/jquery.smartmenus.bootstrap.min.js" integrity="sha256-yQjrAGXVhM4+j4+qFh1W4wg7dPC3IjJ9BId2RO3peEY=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.smartmenus/1.1.0/addons/keyboard/jquery.smartmenus.keyboard.min.js" integrity="sha256-s1xqBJ0LFHg0E4TK8mJ3YnvvIjGGaIgMb5VQzBMqSsk=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jQuery-slimScroll/1.3.8/jquery.slimscroll.min.js" integrity="sha256-qE/6vdSYzQu9lgosKxhFplETvWvqAAlmAuR+yPh/0SI=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.nanoscroller/0.8.5/javascripts/jquery.nanoscroller.min.js" integrity="sha256-PZ5hVPzBFyaJqOVkOryxREjkMR6ke5nCdHLUJi/WQl4=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.0.6/jquery.mousewheel.min.js" integrity="sha256-yBBDkBFfkrJwA7Hk5QPvWTQ8z+9KwZdRCTVE6M+uriY=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/2.8.2/jquery.mCustomScrollbar.min.js" integrity="sha256-LYSEvcYA+RAjvQKCTBuxhJtX8WHClT2O/RNBnoBAuoI=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.cycle2/20140216/jquery.cycle2.min.js" integrity="sha256-aOqeGUxlSzuzTXTzccO1knuWdSJqGjWwTAMN6fRkk2g=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-parallax/1.1.3/jquery-parallax-min.js" integrity="sha256-+r9MHvpJMAqVrQNi6Qu29BYePHsoPhwt/FGxeaNkY7I=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js" integrity="sha256-rD86dXv7/J2SvI9ebmNi5dSuQdvzzrrN2puPca/ILls=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.compatibility.min.js" integrity="sha256-6qGJ9nWqDpK6R/JSalhtI/jbTcbKE3tcFyAUTsMGlCo=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.1/owl.carousel.min.js" integrity="sha256-23g7zdnqzafxt43JVufB7ItjIR2w7KmJyuoTcRJbOpg=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-touchspin/4.2.5/jquery.bootstrap-touchspin.min.js" integrity="sha256-h5WIHC26w8nPP2s/6Ke+pk1qbWeaMKrO3NX0o5I19Rs=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/pace/0.4.17/pace.min.js" integrity="sha256-5iLtWDZnFCR58mWCx19atNxHclE93yoLP6/GFhxNv+k=" crossorigin="anonymous" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-bootstrap/2.5.0/ui-bootstrap-tpls.min.js" integrity="sha256-tyfWW2LtJQNI+l3F0h6xDV/ij6Mfn8lwSKHWOsmEgXM=" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/UAParser.js/0.7.31/ua-parser.min.js" integrity="sha384-2uojH35C3QGTpGdEOY7Ng0dQWNNE2C92bl9M5nUjU6lHkIEOwENq7EpWYGtGiZPe" crossorigin="anonymous" referrerpolicy="no-referrer"&gt;&lt;/script&gt;<br/>
+  &lt;script src="assets/libs/angular-qr-0.2.0/lib/qrcode.js" type="text/javascript"&gt;&lt;/script&gt;<br/>
+  &lt;script src="assets/libs/angular-qr-0.2.0/src/angular-qr.js" type="text/javascript"&gt;&lt;/script&gt;&lt;!-- IE10 viewport hack for Surface/desktop Windows 8 bug --&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/aes.js"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/fixes/ie10-viewport-bug-workaround.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/jquery.elevatezoom.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/jquery/jquery.zoom.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs/pnotify.custom.min.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="assets/libs//modernizr-custom.js" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?v=3.34&amp;key=AIzaSyDCeseQdta9ZNSAEO_csz6M3jwr0B-g8yY&amp;libraries=places&amp;callback=angular.noop" async defer&gt;&lt;/script&gt;<br/>
+  &lt;script src="https://cdnjs.cloudflare.com/ajax/libs/angular-i18n/1.8.2/angular-locale_es-mx.min.js" integrity="sha384-3sMNg8y/IIdrPJ6wTsC4WOQAMCcXGekg2GOk5cdyXaC8P/Kz4v0EFuh6xjt0zrsM" crossorigin="anonymous"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript"&gt;<br/>
+  function loadSettings(settings) {<br/>
+    (settings||[]).forEach(function(s) {<br/>
+      window[Object.keys(s)[0]] = s[Object.keys(s)[0]];<br/>
+    })<br/>
+  }<br/>
+&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="/lacomer/js/main.min.js?000000527"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="https://www.lacomer.com.mx/lacomer-api/api/v1/public/parametros-grales/serchengine/configuration?callback=loadSettings&amp;000000527"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="/lacomer/js/ng-config.js?000000527"&gt;&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" src="/lacomer/js/ng-rec-config.js?000000527"&gt;&lt;/script&gt;&lt;!-- Se remueve tag pingdom --&gt;<br/>
+  &lt;script type="text/javascript" id="" charset=""&gt;dataLayer.push({event:"gtm.js"});&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" id="" charset=""&gt;!function(d,g,e){d.TiktokAnalyticsObject=e;var a=d[e]=d[e]||[];a.methods="page track identify instances debug on off once ready alias group enableCookie disableCookie".split(" ");a.setAndDefer=function(b,c){b[c]=function(){b.push([c].concat(Array.prototype.slice.call(arguments,0)))}};for(d=0;d&lt;a.methods.length;d++)a.setAndDefer(a,a.methods[d]);a.instance=function(b){b=a._i[b]||[];for(var c=0;c&lt;a.methods.length;c++)a.setAndDefer(b,a.methods[c]);return b};a.load=function(b,c){var f="https://analytics.tiktok.com/i18n/pixel/events.js";<br/>
+a._i=a._i||{};a._i[b]=[];a._i[b]._u=f;a._t=a._t||{};a._t[b]=+new Date;a._o=a._o||{};a._o[b]=c||{};c=document.createElement("script");c.type="text/javascript";c.async=!0;c.src=f+"?sdkid\x3d"+b+"\x26lib\x3d"+e;b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(c,b)};a.load("CHRLGKJC77U4209V0NBG");a.page()}(window,document,"ttq");&lt;/script&gt;&lt;iframe height="0" width="0" style="display: none; visibility: hidden;"&gt;&lt;/iframe&gt;<br/>
+  &lt;script id="" text="" charset="" type="text/javascript" src="https://www.artfut.com/static/tagtag.min.js?campaign_code=a3f98c12b7"&gt;&lt;/script&gt;<br/>
+  &lt;div id="batBeacon826078490924" style="width: 0px; height: 0px; display: none; visibility: hidden;"&gt;<br/>
+   &lt;img id="batBeacon124823726648" width="0" height="0" alt="" src="https://bat.bing.com/action/0?ti=97132551&amp;tm=gtm002&amp;Ver=2&amp;mid=48cef6bb-e60d-4642-bcae-079a6d02c79c&amp;bo=1&amp;sid=9c63b5e09fa111f08d2b2d54c6553235&amp;vid=9c639fb09fa111f09eca65645b4be7f0&amp;vids=1&amp;msclkid=N&amp;uach=pv%3D19.0.0&amp;pi=918639831&amp;lg=es-ES&amp;sw=1536&amp;sh=960&amp;sc=24&amp;nwd=1&amp;tl=La%20Comer%20%7C%20Tienda%20en%20L%C3%ADnea&amp;kw=La%20Comer,%20Comercial%20Mexicana,%20ComercialMexicana,%20Tienda,%20Departamentos,%20Abarrotes,%20Alimentos,%20Variedad,%20%20Calidad,%20Promociones,%20Productos,%20Frutas%20y%20verduras,%20Carnes,%20Electr%C3%B3nica,%20Electrodom%C3%A9sticos,%20Precio,%20Supermercado,%20Super,%20Ofertas,%20Compra%20en%20l%C3%ADnea,%20Haz%20tu%20pedido,%20Entrega%20a%20domicilio,%20Servicio%20a%20domicilio,%20Ecommerce,%20La%20Comer%20en%20tu%20casa,%20Tarjeta%20de%20puntos,%20Consumibles,%20Martes%20de%20Carne,%20Mi%C3%A9rcoles%20de%20Plaza,%20D%C3%B3nde%20comprar,%20Pago%20de%20servicios,%20Tarjeta,%20Puntos%20PayBack&amp;p=https%3A%2F%2Fwww.lacomer.com.mx%2Flacomer%2F%23!%2Fhome%3FsuccId%3D287%26succFmt%3D100&amp;r=&amp;lt=5436&amp;evt=pageLoad&amp;sv=2&amp;cdb=AQAQ&amp;rn=206917" style="width: 0px; height: 0px; display: none; visibility: hidden;"&gt;<br/>
+  &lt;/div&gt;<br/>
+  &lt;script type="text/javascript" id="" charset=""&gt;var cookie_name="deduplication_cookie",days_to_store=30,deduplication_cookie_value="admitad",channel_name="utm_source";getSourceParamFromUri=function(){var a=channel_name+"\x3d([^\x26]+)";a=new RegExp(a);return(a.exec(document.location.search)||[])[1]||""};filter=function(a){for(var b=[],c=0;c&lt;a.length;c++)a[c].length&gt;3&&b.push(a[c]);return b};getSecondLevelDomain=function(a){return a=filter(a.split(".")).pop()};<br/>
+getSourceCookie=function(){var a=document.cookie.match(new RegExp("(?:^|; )"+cookie_name.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g,"\\$1")+"\x3d([^;]*)"));return a?decodeURIComponent(a[1]):void 0};<br/>
+setSourceCookie=function(){if(!document.referrer.includes(getSecondLevelDomain(document.location.host))){var a=getSourceParamFromUri(),b=(new URL(document.location)).searchParams;if(!b.get(channel_name)&&b.get("gclid"))a="advAutoMarkup";else if(!a)return;b=days_to_store*864E5;b=new Date(b+ +new Date);a=cookie_name+"\x3d"+a+"; path\x3d/; expires\x3d"+b.toGMTString();b=location.host;b=b.split(".");b[0]==="www"&&b.shift();b=b.join(".");document.cookie=a+"; domain\x3d."+b;document.cookie=a}};setSourceCookie();&lt;/script&gt;<br/>
+  &lt;script type="text/javascript" async src="https://resources.digital-cloud-west.medallia.com/wdcwest/304328/onsite/generic1753631488503.js" charset="UTF-8"&gt;&lt;/script&gt;<br/>
+  &lt;style title="MDigital_animationStyle"&gt;&lt;/style&gt;<br/>
+ &lt;/body&gt;<br/>
+&lt;/html&gt;</code></pre></div></body></html>
